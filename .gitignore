@@ -53,3 +53,7 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Large raw database, re-create with R/01_download_vegvault.R
+data/raw/*.sqlite
+data/raw/*.sqlite-*
