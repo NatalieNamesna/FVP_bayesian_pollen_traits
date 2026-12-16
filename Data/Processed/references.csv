@@ -1,0 +1,1665 @@
+reference_id,mandatory,reference_detail
+5,1,"Enquist, B J, B Sandel, B Boyle, J-C Svenning, B J McGill, J C Donoghue, C E Hinchliff, et al. ‘Botanical Big Data Shows That Plant Diversity in the New World Is Driven by Climatic-Linked Differences in Evolutionary Rates and Biotic Exclusion’, n.d."
+6109,1,FAO & IIASA. 2023. Harmonized World Soil Database version 2.0. Rome and Laxenburg. https://doi.org/10.4060/cc3823en
+6110,1,FAO & IIASA. Harmonized World Soil Database version 2.2. https://data.apps.fao.org/catalog/iso/ff5c613c-75bb-46a9-a162-bc728059b465. Licence: CC BY 4.0
+1559,1,"Flantua, S. G. A., Mottl, O., Felde, V. A., Bhatta, K. P., Birks, H. H., Grytnes, J.-A., Seddon, A. W. R., & Birks, H. J. B. (2023). A guide to the processing and standardization of global palaeoecological data for large-scale syntheses using fossil pollen. Global Ecology and Biogeography, 32, 1377–1394. https://doi.org/10.1111/geb.13693"
+1560,1,"Grimm, E.C., 2008. Neotoma: an ecosystem database for the Pliocene, Pleistocene, and Holocene. Illinois State Museum Scientific Papers E Series, 1."
+6105,1,"Karger D.N., Conrad, O., Böhner, J., Kawohl, T., Kreft, H., Soria-Auza, R.W., Zimmermann, N.E, Linder, H.P., Kessler, M. (2018): Data from: Climatologies at high resolution for the earth’s land surface areas. EnviDat. https://doi.org/10.16904/envidat.228.v2.1"
+6107,1,"Karger, D. N., M. P. Nobis, S. Normand, C. H. Graham, and N. E. Zimmermann. 'CHELSA-TraCE21k: downscaled transient temperature and precipitation data since the last glacial maximum. EnviDat. 2020. https://www.doi.org/10.16904/envidat.211"
+6108,1,"Karger, Dirk Nikolaus, Michael P. Nobis, Signe Normand, Catherine H. Graham, and Niklaus E. Zimmermann. 'CHELSA-TraCE21k–high-resolution (1 km) downscaled transient temperature and precipitation data since the Last Glacial Maximum. Climate of the Past 19, no. 2 (2023): 439-456. https://doi.org/10.5194/cp-19-439-2023"
+6106,1,"Karger, Dirk Nikolaus, Olaf Conrad, Jürgen Böhner, Tobias Kawohl, Holger Kreft, Rodrigo Wilber Soria-Auza, Niklaus E. Zimmermann, H. Peter Linder, and Michael Kessler. Climatologies at high resolution for the earth’s land surface areas. Scientific data 4, no. 1 (2017): 1-20. https://doi.org/10.1038/sdata.2017.122"
+3798,1,"Kattge J, Bönisch G, Díaz S, et al. TRY plant trait database – enhanced coverage and open access. Glob Change Biol. 2020; 26: 119–188. https://doi.org/10.1111/gcb.14904"
+6,1,"S, Maitner Brian, Boyle Brad, Casler Nathan, Condit Rick, Donoghue John, Duran Sandra M, Guaderrama Daniel, et al. ‘The Bien r Package: A Tool to Access the Botanical Information and Ecology Network (BIEN) Database’. Methods in Ecology and Evolution 9, no. 2 (n.d.): 373–79. https://doi.org/10.1111/2041-210X.12861."
+2,1,"Sabatini FM, Lenoir J, Hattab T, et al. sPlotOpen – An environmentally balanced, open-access, global dataset of vegetation plots. Global Ecol Biogeogr. 2021; 30: 1740–1764. https://doi.org/10.1111/geb.13346"
+1,1,"VegVault: an interdisciplinary database linking paleo-, and neo-vegetation data with functional traits and abiotic drivers"
+6104,1,gridpoints - artificially created by O. Mottl
+1576,0,(Brzeziecki & Kienast 94)
+1654,0,1/3 average of stem length in Butcher (1961) and Stace (191)
+1655,0,1/3 height of A. prostrata (because procumbent)
+1656,0,1/3 size of O. corniculata
+1657,0,10 cm higher than F. vesca
+1658,0,"10 cm less than P. chlorantha, as in CTW (1962)"
+1659,0,2/3 stem length in Butcher (1961);  CTW (1962) do not suggest more robust than F. capreolata
+1660,0,20 cm less than O. biennis
+1661,0,2m taller than P. laurocerasus
+1662,0,50% of Stace (1997) - normally prostrate
+1663,0,"75% of Stace (1997) - ""decumbent or scrambling"""
+1664,0,"75% of Stace (1997) - ""scrambling"""
+1665,0,75% of Stace (1997) - decumbent to ascending
+1666,0,75% of Stace (1997) - decumbent to erect
+1667,0,75% of Stace (1997) - procumbent to erect
+1668,0,"75% of Stace (1997), reduced because decumbent"
+1669,0,A&T State University 2007
+1670,0,A. Fernandes (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managi ...
+1671,0,A. J. M. Leeuwenberg (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiac ...
+1672,0,A. J. M. Leeuwenberg and F. K. Kupicha et al. (1985) Flora Zambesiaca  Vol. 7 Part 2; Kew Publi ...
+1673,0,A. R. Torre (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managin ...
+1674,0,A. R. Torre and A. E. Gonçalves (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flor ...
+1675,0,A. R. Vickery (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Manag ...
+1676,0,A. Radcliffe-Smith (1996) Flora Zambesiaca  Vol. 9 Part 4; Kew Publishing and Flora Zambesiaca  ...
+1677,0,A. W. Exell (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Managin ...
+1678,0,A. W. Exell (1961) Flora Zambesiaca  Vol. 1 Part 2; Kew Publishing and Flora Zambesiaca Managin ...
+1679,0,A. W. Exell (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managin ...
+1680,0,A. W. Exell (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Managin ...
+1681,0,A. W. Exell (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managin ...
+1682,0,A. W. Exell and E. Milne-Redhead (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flo ...
+1897,0,AUGSPURGER1983
+5967,0,"Aakala T, Shimatani I, Abe T, Kubota Y, Kuuluvainen T (2015) Crown asymmetry in high latitude forests: disentangling the directional effects of tree competition and solar radiation. Oikos 125(7): 1035-1043. http://dx.doi.org/10.1111/oik.02858"
+1900,0,Aarssen (1981)
+1901,0,Aarssen et al. (1986)
+5968,0,"Abakumova M, Zobel K, Lepik A, Semchenko M (2016) Plasticity in plant functional traits is shaped by variability in neighbourhood species composition. New Phytologist 211(2): 455–463. http://dx.doi.org/10.1111/nph.13935"
+1903,0,"Abakumova, M., Zobel K., Lepik, A., Semchenko, M. (2016) Plasticity in plant functional traits is shaped by variability in neighbourhood species composition. New Phytologist 211:455–463 doi:10.1111/nph.13935"
+1910,0,Ackerly
+1915,0,Aeschimann & Burdet (1994)
+1916,0,Aeschimann & Burdet (1994) - British floras not giving height
+1917,0,"Aeschimann & Burdet (1994) - CTW (1962) too low, Stace (1997) too high"
+1918,0,"Aeschimann & Burdet (1994) - height in CTW wrong; it is a bigger plant than A. maculatum, to 60 ..."
+1919,0,Aeschimann & Burdet (1994) = average of CTW (1962) and Stace (1997)
+1920,0,"Aeschimann & Burdet (1994), conf. MOH by measurement of garden plants;  value 80 cm in Stace (1 ..."
+1921,0,Aeschimann & Burdet (1994);  measurement of garden plants conf. by MOH
+1924,0,Aguiar
+1925,0,Aguinagalde Itziar(2005): Effects of life-history traits and species distribution on genetic structu
+1926,0,"Aguinagalde, I., Hampe, A., Martin, J.P., Duminil, J., Petit, R.J. (2005). Effects of life hist ..."
+1932,0,Aichele & Schwelger (1988)
+1939,0,Aksoy et al. (1998)
+1941,0,Alabama Forestry Commission 2007
+1946,0,"Ali, H.E., Reineking, B. & Münkemüller, T. Plant Soil (2017) 411: 359. https://doi.org/10.1007/s11104-016-3036-5"
+1947,0,"Alla, A. Q., Camarero, J. J., Montserrat-Marto, G. (2013). Seasonal and inter-annual variabilit ..."
+1950,0,"Alvarez, R., Valbuena, L., Calvo, L. (2007). Effect of high temperatures on seed germination an ..."
+1954,0,Andersen1988
+1955,0,Andersen1998
+5971,0,"Anderson-Teixeira KJ, McGarvey JC, Muller-Landau HC, Park JY, Gonzalez-Akre EB, Herrmann V, Bennett AC, So CV, Bourg NA, Thompson JR, McMahon SM, McShea WJ (2015) Size-related scaling of tree form and function in a mixed-age forest. Functional Ecology 29(12): 1587–1602. http://dx.doi.org/10.1111/1365-2435.12470"
+1959,0,"Angosto, T., Matilla, A.J. (1993). Germination, seed-coat structure and protein patterns of see ..."
+1964,0,Antonovics1985
+1974,0,"Arianoutsou, M., Kokkini, S. (1988). Vegetation, nutrition and climate data tables. I. Natural  ..."
+1978,0,"Arora K, Grace J, Stewart F 1982 Botanical Journal of the Linnean Society 85 169-177"
+1980,0,As TMAXHT;  floras give higher
+1988,0,Atkinson (1992)
+1989,0,Atkinson MD 1992 Journal of Ecology 80 837-870
+1992,0,"Aubin, I. & JP Ricard. 2000. Ensemencement d’espèces compatibles dans les emprises de distribut ..."
+1997,0,"Aubin, I., C. Messier, and D. Kneeshaw. 2005. Population structure and growth acclimation of mo ..."
+1999,0,"Aubin, I., Messier, C., Gachet, S., Lawrence, K., McKenney, D., Arseneault, A., Bell, W., De Grandpré, L., Shipley, B., Ricard, J.P. and Munson, A.D., 2012. TOPIC–traits of plants in Canada. Natural Resources Canada, Canadian Forest Service, Sault Ste. Marie, Ontario. Online [URL] TOPIC website :http://cfs.cloud.nrcan.gc.ca/ctn/topic.php"
+2007,0,Augspurger1987
+2008,0,Augspurger1992
+2012,0,Average of subspecies
+2014,0,"Azcarate, F. M., Sanchez, A. M., Arqueros, L., Peco, B. (2002). Abundance and habitat segregati ..."
+2015,0,"Azcarate, F.M., Manzano, P., Peco, B. (2010). Testing seed-size predictions in Mediterranean an ..."
+2017,0,B. L. Stannard (1988) Flora Zambesiaca  Vol. 9 Part 1; Kew Publishing and Flora Zambesiaca Mana ...
+2018,0,"B. Mackinder, R. Pasquet, R. Polhill and B. Verdcourt (2001) Flora Zambesiaca  Vol. 3 Part 5; K ..."
+2019,0,B. Verdcourt (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managi ...
+2020,0,B. Verdcourt (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managi ...
+2021,0,B. Verdcourt (1989) Flora Zambesiaca  Vol. 5 Part 1; Kew Publishing and Flora Zambesiaca Managi ...
+2022,0,B. Verdcourt (1990) Flora Zambesiaca  Vol. 7 Part 4; Kew Publishing and Flora Zambesiaca Managi ...
+2023,0,B. Verdcourt (2000) Flora Zambesiaca  Vol. 3 Part 6; Kew Publishing and Flora Zambesiaca Managi ...
+2024,0,B.L. Stannard (1997) Flora Zambesiaca  Vol. 9 Part 2; Kew Publishing and Flora Zambesiaca Manag ...
+2026,0,BIOPOP April 2005
+2031,0,"Baeza, M. J. (2001). Aspecto ecologicos y tecnicas de control del combustible (roza y quema con ..."
+2032,0,"Baeza, M. J., Raventos, J., Escarre,  A., Vallejo, V. R. (2006). Fire risk and vegetation struc ..."
+2034,0,"Bahn, M., G. Wohlfahrt, E. Haubner, I. Horak, W. Michaeler, K. Rottmar, U. Tappeiner, and A. Cernusca. 1999. Leaf photosynthesis, nitrogen contents and specific leaf area of 30 grassland species in differently managed mountain ecosystems in the Eastern Alps. Pages 247-255 in A. Cernusca, U. Tappeiner, and N. Bayfield, editors. Land-use changes in European mountain ecosystems. ECOMONT- Concept and Results. Blackwell Wissenschaft, Berlin."
+2037,0,Baker (1947a)
+2038,0,Baker HG 1948 New Phytologist 47 131-145
+2040,0,Baker et al. (1994)
+2041,0,Bakker et al. (1996)
+2048,0,"Balestri, E., Cinelli, F. (2004) Germination and early seedling establishment capacity of Pancr ..."
+2050,0,"Ballesteros, D., Meloni, F., Bacchetta, G. (editors) (2015). Manual for the propagation of sele ..."
+2051,0,Balme OE 1954 Journal of Ecology 42 234-240
+2052,0,Bannister P 1965 Journal of Ecology 53 527-542
+2054,0,"Banwell G, Lawrie S 1991    unpublished data, York University"
+2064,0,Barik1996
+2065,0,Barling DM 1955 Watsonia 3 210-212
+2066,0,Barling DM 1959 Watsonia 4 147-168
+2072,0,"Barry R, Wade PM 1986 Journal of Ecology 74 289-294"
+2073,0,Baruch
+2082,0,Bassett & Munro (1987)
+2083,0,Bassow
+2084,0,Bassow and Bazzaz (1997)
+2086,0,"Bastida, F., Talavera, S., Ortiz, P. L., Arista, M. (2009). The interaction between Cistaceae a ..."
+2087,0,"Bateman RM, Denholm I 1988 Watsonia 17 319-349"
+2089,0,"Bean (1950-1) - ""at its best over 100 ft"""
+2090,0,Bean (1950-1) - the books that say 40 m are unrealistic
+2093,0,Beddows (1967)
+2094,0,Beddows A. R. (1973): Biological flora of the British Isles: Lolium multiflorum Lam.
+2095,0,Beddows AR 1973 Journal of Ecology 61 587-600
+2096,0,"Beerling DJ, Perrins JM 1993 Journal of Ecology 81 367-382"
+2097,0,"Beerling, D. J. 1998 Journal of Ecology 86 872-893 Biological Flora of the British Isles :"
+2098,0,Beier (1991)
+2099,0,Beikircher & Mayr 2008
+2100,0,Beikircher & Mayr 2009
+2101,0,"Beikircher et al., submitted"
+2102,0,"Belinda R Wheeler, Michael J Hutchings 2002 Journal of Ecology 90(3) 581‚Äì591 Phyteuma spicatum"
+2105,0,"Bell, JNB, Tallis JH 1973 Journal of Ecology 61 289-305"
+2107,0,"Ben-Hur, E., Kadmon, R. (2015). An experimental test of the relationship between seed size and  ..."
+2108,0,Bennett MD 1972 Proceedings of the Royal Society of London B 181 109-135
+2109,0,Berg H.(1999): Offspring performance in three cleistogamous Viola species [145]
+2111,0,"Bergholz, K., May, F., Ristow, M., Giladi, I., Ziv, Y., & Jeltsch, F. (2017). Two Mediterranean ..."
+2113,0,"Bernard-Verdier, M., Navas, M.-L., Vellend, M., Violle, C., Fayolle, A., Garnier, E. (2012). Co ..."
+2114,0,"Berner, L. T., H. D. Alexander, M. M. Loranty, P. Ganzlin, M. C. Mack, S. P. Davydov, and S. J. Goetz (2015), Biomass allometry for alder, dwarf birch, and willow in boreal forest and tundra ecosystems of far northeastern Siberia and north-central Alaska, Forest Ecology and Management, 337, 110-118"
+2117,0,Best & McIntyre (1975)
+2118,0,Best K. F.(1977): The biology of canadian weeds. 22. Descurania sophia (L.) Webb [57]
+2119,0,Best KF et al 1980 Canadian Journal of Plant Science 60 651-663
+2122,0,Bhaskar et al. 2007
+2125,0,Biol. Flora (2005)
+2126,0,BiolFlor
+2127,0,Bishop & Davy (1994)
+2128,0,Bishop GF 1991    personal communication
+2129,0,"Bjorkman, AD, IH Myers-Smith, SC Elmendorf, S Normand, HJD Thomas, and 86 others (2018) Tundra Trait Team: a database of plant traits spanning the tundra biome. Global Ecology and Biogeography 27(12): 1402-1411."
+2131,0,"Blade, C., Vallejo, V. R. (2008). Seed mass effects on performance of Pinus halepensis Mill. se ..."
+2132,0,"Blanco, 2005; Blanco et. al. 2007"
+2137,0,"Blonder, B, Kapas, RE, Dalton, RM, Graae, BJ, Heiling, JM, Opedal, ØH. Microenvironment and functional&#8208;trait context dependence predict alpine plant community dynamics. J Ecol. 2018; 106: 1323– 1337. https://doi.org/10.1111/1365-2745.12973"
+2142,0,Bloom2002
+2147,0,"Bochet, E., Garcoa-Fayos, P. (2015). Identifying plant traits: A key aspect for species selecti ..."
+2152,0,"Bolos, O., Vigo, J. (1984-2001). Flora dels Paisos Catalans. Ed. Barcino, Barcelona, Spain."
+2163,0,Bond1988
+2164,0,Bongers
+2167,0,Boorman & Fuller (1984)
+2168,0,Boorman LA 1967 Journal of Ecology 55 221-232
+2169,0,"Boorman LA, Fuller RM 1984 New Phytologist 69 609-629"
+2174,0,Bosc et al. 2003
+2175,0,Boshier1995
+2176,0,"Bostock SJ, Benton RA 1979 Journal of Ecology 67 91-107"
+2178,0,Botanic Gardens Trust PlantNET 2007
+2184,0,Boutin & Harper (1991)
+2185,0,Boutin (1987)
+2193,0,"Boydak, M. (1985). The distribution of Phoenix theophrasti in the Datca Peninsula, Turkey. Biol ..."
+2194,0,"Boydak, M., Barrow, S. A. (1995). A new locality for Phoenix theophrasti in Turkey: Goelkoey-Bo ..."
+2195,0,"Boydak, M., Dirik, H., Calikoglu, M. (2006). Biology and sylviculture of Turkish red pine. Laze ..."
+2196,0,Bragazza L (2009) Conservation priority of Italian alpine habitats: a floristic approach based on potential distribution of vascular plant species. Biodiversity and Conservation  18: 2823–2835.
+2199,0,Bramwell & Bramwell 1984
+2200,0,"Breda et al., 1993"
+2201,0,"Brendan Choat, Steven Jansen, Tim J. Brodribb, Herve Cochard, Sylvain Delzon, Radika Bhaskar, Sandra J. Bucci, Taylor S. Feild, Sean M. Gleason, Uwe G. Hacke, Anna L. Jacobsen, Frederic Lens, Hafiz Maherali, Jordi Martinez-Vilalta, Stefan Mayr, Maurizio Mencuccini, Patrick J. Mitchell, Andrea Nardini, Jarmila Pittermann, R. Brandon Pratt, John S. Sperry, Mark Westoby, Ian J. Wright & Amy E. Zanne (2012) Global convergence in the vulnerability of forests to drought. Nature 491:752-755 doi:10.1038/nature11688"
+2203,0,"Bricca, A., Conti, L., Tardella, M. F., Catorci, A., Iocchi, M., Theurillat, J. P., & Cutini, M. (2019). Community assembly processes along a sub-Mediterranean elevation gradient: analyzing the interdependence of trait community weighted mean and functional diversity. Plant Ecology, 220(12), 1139-1151"
+2204,0,"Brickell, C. (editor) 1996    Encyclopedia of Garden Plants, Dorling Kindersley"
+2205,0,Brightmore D 1968 Journal of Ecology 56 613-620
+2206,0,Brightmore D 1979 Journal of Ecology 67 1097-1107
+2207,0,Brodribb & Cochard 2009
+2208,0,Brown VK et al 1987 Journal of Ecology 75 1173-1189
+2216,0,Bruun Hans Henrik(2005): Distinct patterns in alpine vegetation around dens of the Arctic fox [28]
+2218,0,"Bruun, H.H. 2005 Journal of Ecology 93(2) 441‚Äì470 Rosa Rugosa"
+2220,0,Brzeziecki1994
+2221,0,"Brändel, M. 2006 Wetlands Ecology and Management 14 11-28 Effect of temperature on dormancy and..."
+2223,0,Bucci et al. 2004
+2224,0,Bucci et al. 2006
+2225,0,Bucci et al. 2008
+2226,0,Bucci et al. 2009
+2229,0,"Bucher.E., Kofle, V., Vorwohl, G., and Zeiger, E. 2004 Das  Pollenbild der Studtiroler Honiger ..."
+2230,0,Bugman1996
+2231,0,"Buhk, C. (buhk@uni-trier.de)"
+2234,0,"Bullard E, Crawford RMM 1991    personal communication"
+2235,0,Bullock1977
+2236,0,Burbridge1982
+2237,0,Burdon (1983)
+2241,0,Burgess and Dawson 2006
+2242,0,Burns & Honkala [cited 2006]
+2244,0,"Burrascano S, Copiz R, Del Vico E, Fagiani S, Giarrizzo E, Mei M, Mortelliti A, Sabatini FM, Blasi C (2015) Wild boar rooting intensity determines shifts in understorey composition and functional traits. COMMUNITY ECOLOGY 16(2) 244-253 DOI: 10.1556/168.2015.16.2.12"
+2261,0,Butcher (1951)
+2262,0,Butcher (1961)
+2263,0,"Butcher (1961) - CTW (1962) ""rather robust"""
+2264,0,Butcher (1961) - also estimatedcanopy height
+2265,0,Butcher (1961) - flowering stems
+2266,0,Butcher (1961) - half prostrate stem length
+2267,0,Butcher (1961) - half stem length
+2268,0,Butcher (1961) - height of flowering stems
+2269,0,Butcher (1961) - height of scape
+2270,0,"Butcher (1961) - height, not length"
+2271,0,Butcher (1961) - length of ascending branches
+2272,0,Butcher (1961) - petiole length
+2273,0,Butcher (1961) - stem height
+2274,0,Butcher (1961) - stem height;  Stace (1991) - submerged length
+2275,0,Butcher (1961) = Aeschimann & Burdet (1994)
+2276,0,"Butcher (1961), as R. calcarea"
+2277,0,"Butcher (1961);  ""may reach 6 m"" (CTW 1962)"
+2278,0,"Butcher (1961);  also blade 5 cm, petiole longer than blade (CTW)"
+2279,0,Butcher (1962)
+2280,0,Butcher RW 1947 Journal of Ecology 34 345-353
+2286,0,C. C. Berg (1991) Flora Zambesiaca  Vol. 9 Part 6; Kew Publishing and Flora Zambesiaca Managing ...
+2287,0,C. C. Townsend (1988) Flora Zambesiaca  Vol. 9 Part 1; Kew Publishing and Flora Zambesiaca Mana ...
+2288,0,C. Jeffrey (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managing ...
+2289,0,C. M. Wilmot-Dear (1991) Flora Zambesiaca  Vol. 9 Part 6; Kew Publishing and Flora Zambesiaca M ...
+2290,0,C. Zimudzi & G. V. Pope (2001) Flora Zambesiaca  Vol. 12 Part 3; Kew Publishing and Flora Zambe ...
+2292,0,"CDP - measurement in CGE ""exceptionally large plants scarcely reach 20"""
+2293,0,"CDP - measurement in CGE 55 cm but ""getting too large for herbarium sheet""; Stace (1997) - ""large"""
+2294,0,"CDP - measurement in CGE of subsp. vestita;  Stace (1997) ""small or medium"""
+2295,0,"CDP - measurement in CGE, most plants less than 10 cm;  Stace (1997) ""small"""
+2296,0,"CDP - measurement in CGE;  Stace (1991) ""plant large"";  height conf. in garden (MOH)"
+2297,0,"CDP - measurement in CGE;  Stace (1997) ""large"""
+2298,0,"CDP - measurement in CGE;  Stace (1997) ""medium"""
+2299,0,"CDP - measurement in CGE;  Stace (1997) ""plant medium"""
+2300,0,"CDP - measurement in CGE;  Stace (1997) ""rather small"""
+2301,0,"CDP - measurement in CGE;  Stace (1997) ""small"""
+2302,0,CDP personal observation;  petiole length c. 4 cm (Roles illustration)
+2304,0,CTW (1962)
+2305,0,CTW (1962) - Jermy et al. value is extreme
+2306,0,CTW (1962) - Stace's 2.5 m is extreme
+2307,0,CTW (1962) - but this is diameter of heads
+2308,0,CTW (1962) - half length of 60 cm
+2309,0,CTW (1962) - half size of A. nodiflorum
+2310,0,CTW (1962) - half stem length
+2311,0,CTW (1962) - leaf length
+2312,0,CTW (1962) - leaf length;  longest leaves in Monks Wood to 33 cm
+2313,0,CTW (1962) - leaf length;  stem length rarely exceeding 10 cm (Stace 1997)
+2314,0,CTW (1962) - length of fruiting stem
+2315,0,CTW (1962) - lf length
+2316,0,CTW (1962) - lf length (lamina + petiole)
+2317,0,CTW (1962) - max leaf length
+2318,0,CTW (1962) - smaller than T. polytrichus
+2319,0,CTW (1962) - stem height
+2320,0,CTW (1962) = Aeschimann & Burdet (1994)
+2321,0,CTW (1962) = average of Sell & Murrell (1996) and Butcher (1961)
+2322,0,CTW (1962) and Stace (1997)
+2323,0,"CTW (1962);  Stace (1997) says ""to 75 cm, often much less"""
+2324,0,CTW (1992)
+2325,0,CTW (1992) - terrestrial height is 3 x width of lvs
+2326,0,CTW (250 cm) is extreme - 80 lopped off (MOH)
+2327,0,CTW (300 cm) is extreme - 100 lopped off (MOH)
+2328,0,CTW(1962)
+2335,0,Cain1998
+2337,0,Callaghan (1998)
+2338,0,"Calvo, L., Hernandez, V., Valbuena, L., Taboada, A. (2016). Provenance and seed mass determine  ..."
+2345,0,Campbell Daniel R.(2003): Germination and seedling growth of bog plants in relation to the recoloniz
+2350,0,"Campetella, G; Botta-Dukát, Z; Wellstein, C; Canullo, R; Gatto, S; Chelli, S; Mucina, L; Bartha, S (2011): Patterns of plant trait-environment relationships along a forest succession chronosequence. Agriculture, Ecosystems & Environment, 145(1), 38-48. doi:10.1016/j.agee.2011.06.025"
+2351,0,Canham et al. 2009
+2352,0,"Canopy height, est. by MOH"
+2353,0,Carey1993
+2354,0,Carlisle & Brown (1968)
+5982,0,"Carmona CP, Rota C, Azcárate FM, Peco B (2015) More for less: sampling strategies of plant functional traits across local environmental gradients. Functional Ecology 29(4): 579-588. http://dx.doi.org/10.1111/1365-2435.12366"
+2358,0,"Carrio, E., Gueemes, J. (2013). The role of a mixed mating system in the reproduction of a Medi ..."
+2362,0,"Carta, A., Skourti, E., Mattana, E., Vandelook, F., Thanos, C. A. (2017). Photoinhibition of se ..."
+5983,0,"Carus J, Paul M, Schröder B (2016) Vegetation as self-adaptive coastal protection: reduction of current velocity and morphologic plasticity of a brackish marsh pioneer. Ecology and Evolution 6(6): 1579–1589. http://dx.doi.org/10.1002/ece3.1903"
+2363,0,"Carvalho, M., Rocha, J., Carnide, V., Martins, S., Mus, M., Amich, F., Almeida, R., Machado, C. ..."
+2364,0,"Casals, P., & Rios, A. I. (2018). Burning intensity and low light availability reduce resprouti ..."
+2367,0,Casper1987
+2371,0,"Castro-Doez, P., Montserrat-Marto, G., Cornelissen, J. H. C. (2003). Trade-offs between phenolo ..."
+2372,0,"Castroviejo, S. (editor) (1986-2015). Flora iberica. Plantas vasculares de la penonsula Iberica ..."
+2373,0,"Catal, Y. (2009). Increment and growth in Brutian Pine (Pinus brutia Ten.) stands of west Medit ..."
+2374,0,"Catalonian Mediterranean Forest Trait Database. By Josep Penuelas. Taken from TRY database, 201 ..."
+2375,0,"Catav, S. S., Bekar, I., Ates, B. S., Ergan, G., Oymak, F., Uelker, E. D., Tavsanoglu, C. (2012 ..."
+2376,0,"Catav, S. S., Kuecuekakyuez, K., Akbas, K., Tavsanoglu, C. (2014). Smoke-enhanced seed germinat ..."
+2377,0,"Catav, S.S., Kuecuekakyuez, K., Tavsanoglu, C., Akbas, K. (2015). Effects of aqueous smoke and  ..."
+2380,0,"Catry, F. X., Moreira, F., Duarte, I., Acacio, V. (2009). Factors affecting post-fire crown reg ..."
+2381,0,"Catry, F., Pausas, J., Moreira, F., Fernandes, P., Rego, F. (2013). Post-fire response variabil ..."
+2382,0,"Caturla, R. N., Raventos, J., Gua rdia, R., Vallejo, V. R. (2000). Early post-fire regeneration ..."
+2384,0,Cavendar
+2389,0,"Cavender-Bares, J., Cortes, P., Rambal, S., Joffre, R., Miles, B., Rocheteau, A. (2005). Summer ..."
+2390,0,Cavers & Harper (1964)
+2391,0,"Cavers PB, Harper JL 1964 Journal of Ecology 52 737-766"
+2392,0,Cavers et al. (1979)
+2395,0,"Cerabolini, B., Ceriani, R. M., Caccianiga, M., Andreis, R. D., Raimondi, B. (2003). Seed size, ..."
+2397,0,"Cerda , A., Borja, M. E. L., Ubeda, X., Martonez-Murillo, J. F., Keesstra, S. (2017). Pinus hal ..."
+2398,0,"Cerda , A., Garcoa-Fayos, P. (2002). The influence of seed size and shape on their removal by w ..."
+2404,0,Cernusak et al. 2006
+2409,0,Ceschia et al. 2002
+2412,0,Chadwick MJ 1960 Journal of Ecology 48 255-267
+2414,0,"Chaideftou, E., Thanos, C.A., Dimopoulos, P. (2006) Plant functional traits in relation to seed ..."
+2420,0,Chapin
+2422,0,Chapotin et al. 2006
+2431,0,"Chen et al. 2009a, b"
+2444,0,Choat et al. 2004
+2445,0,Choat et al. 2005
+2446,0,Choat et al. 2007
+2450,0,"Chozas, S., Correia, O., Santos, A. M., & Hortal, J. (2017). Trait dynamics of Mediterranean xe ..."
+2451,0,Christ (2002)
+2454,0,Christman et al. 2009
+2455,0,Christod
+2457,0,Chua
+2459,0,"Ciccarelli D. (2015) - Mediterranean coastal dune vegetation: Are disturbance and stress the key selective forces that drive the psammophilous succession? Estuarine, Coastal and Shelf Science 165(5):247–253 doi: 10.1016/j.ecss.2015.05.023"
+2460,0,"Ciocarlan V. (2009). The illustrated Flora of Romania. Pteridophyta et Spermatopyta. Editura Ceres, 1141 p (in Romanian)."
+2461,0,"Clapham AR 1978    Upper Teesdale, the area and its natural history, Collins, London"
+2462,0,"Clapham AR, Pearsall WH, Richards PW 1942 Journal of Ecology 30 385-395"
+2463,0,"Clapham AR, Tutin TG, Moore DM 1987    Flora of the British Isles, 3rd ed, Cambridge University..."
+2464,0,"Clapham AR, Tutin TG, Warburg EF 1962    Flora of the British Isles, 2nd edition, Cambridge Uni..."
+2465,0,"Clapham AR, Tutin TG, Warburg EF 1962 Cambridge University Press   Flora of the British Isles, ..."
+2467,0,Clark SC 1974 Journal of Ecology 62 937-958
+2476,0,"Clemente, A. S., Rego, F. C., Correia, O. A. (2007). Seed bank dynamics of two obligate seeders ..."
+2479,0,Cochard & Tyree 1990
+2480,0,Cochard 1992
+2481,0,Cochard 2002
+2482,0,Cochard 2006
+2483,0,Cochard et al. 1992
+2484,0,Cochard et al. 1992a
+2485,0,Cochard et al. 1992b
+2486,0,Cochard et al. 1994
+2487,0,Cochard et al. 1996
+2488,0,Cochard et al. 1997
+2489,0,Cochard et al. 1999
+2490,0,Cochard et al. 2005
+2491,0,Cochard et al. 2007
+2492,0,Cochard et al. unpublished
+2495,0,Cody W. J.(1975): The biology of canadian weeds. 15. Pteridium aquilinum (L.) Kuhn [55]
+2498,0,Coker PD 1962 Journal of Ecology 50 833-840
+2499,0,Coley
+2502,0,"Compton, S.G., and Key, R.S. 2000 Journal of Ecology 88 535 - 547 Biological Flora of the Briti..."
+2504,0,Comstock 2000
+2506,0,Conert (2000)
+2510,0,Coombe DE 1956 Journal of Ecology 44 701-713
+2511,0,Cooper & Johnson (1984)
+2512,0,"Copete, E., Herranz, J. M., Copete, M. a., Ferrandis, P. (2014). Interpopulation variability o ..."
+2513,0,"Copete, E., Herranz, J.M., Copete, M.A., Baskin, J.M. Baskin, C.C. (2011). Non-deep complex mor ..."
+2515,0,CornelUK
+2519,0,Cornelissen et al. (1996)
+2520,0,"Cornelissen, J. H. C. 1996. An experimental comparison of leaf decomposition rates in a wide range of temperate plant species and types. Journal of Ecology 84:573-582."
+2521,0,"Cornelissen, J. H. C., B. Cerabolini, P. Castro-Diez, P. Villar-Salvador, G. Montserrat-Marti, J. P. Puyravaud, M. Maestro, M. J. A. Werger, and R. Aerts. 2003. Functional traits of woody plants: correspondence of species rankings between field adults and laboratory-grown seedlings? Journal of Vegetation Science 14:311-322."
+2522,0,"Cornelissen, J. H. C., H. M. Quested, D. Gwynn-Jones, R. S. P. Van Logtestijn, M. A. H. De Beus, A. Kondratchuk, T. V. Callaghan, and R. Aerts. 2004. Leaf digestibility and litter decomposability are related in a wide range of subarctic plant species and types. Functional Ecology 18:779-786."
+2523,0,"Cornelissen, J. H. C., P. C. Diez, and R. Hunt. 1996. Seedling growth, allocation and leaf attributes in a wide range of woody plant species and types. Journal of Ecology 84:755-765."
+2524,0,Cornelissen_UK
+2525,0,Cornelissen_UK_summer
+2533,0,CornwellOZ
+2536,0,Coste et al. (2005)
+2537,0,Coulson2001
+2538,0,Cousens & Mortimer (1995)
+2555,0,"Crivellaro, A., Schweingruber, F. H., Christodoulou, C. S., Papachristophorou, T., Tsintides, T ..."
+2562,0,Cross JR 1975 Journal of Ecology 63 345-364
+2563,0,"Cross, A. T., Paniw, M., Ojeda, F., Turner, S. R., Dixon, K. W., Merritt, D. J. (2017). Definin ..."
+2567,0,Crowder AA et al 1990 Journal of Ecology 78 233-267
+2571,0,Cullen J 1986 Notes from the Royal Botanic Garden Edinburgh 43 277-281
+2578,0,D. Bridson (1998) Flora Zambesiaca  Vol. 5 Part 2; Kew Publishing and Flora Zambesiaca Managing ...
+2579,0,D. M. Bridson (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Manag ...
+2580,0,D. Philcox (1990) Flora Zambesiaca  Vol. 8 Part 2; Kew Publishing and Flora Zambesiaca Managing ...
+2581,0,DNR
+2582,0,DOI: 10.5281/zenodo.3258342
+2584,0,"Dalaka, A., Sgardelis, S. (2006). Life strategies and spatial arrangement of grasses in a Medit ..."
+2585,0,Dale M. P.(1992): The ecophysiology of  Veronica chamaedrys V. montana and V. officinalis. I. Light
+2586,0,Dale MP 1991    personal communication
+2587,0,"Daligault, O. (1991). Caracteristiques physiques des aiguilles de pin. Document PIF1991-12. Lab ..."
+2589,0,Dallimore &  Jackson (1948)
+2597,0,Dallman (1933)
+5987,0,"Dalponte M, Coomes DA (2016) Tree-centric mapping of forest carbon density from airborne laser scanning and hyperspectral data. Methods in Ecology and Evolution, online in advance of print. http://dx.doi.org/10.1111/2041-210X.12575"
+2598,0,Damesin 2003
+2599,0,Danchenko et al. (1977)
+2601,0,Daniels RE 1991    personal communication
+2603,0,"Daskalakou, E. N., Koutsovoulou, K., Mavroeidi, L., Tsiamitas, C., Kafali, E., Radaiou, P. E.,  ..."
+2604,0,Data from Banc de Llavors - Generalitat Valenciana (germoplasm bank of the regional goverment)  ...
+2605,0,Davey AJ 1961 Journal of Ecology 49 753-759
+2607,0,"David RW, Kelcey JG 1985 Journal of Ecology 73 1021-1039"
+2608,0,Davidson AW 1971 Journal of Ecology 59 493-505
+2610,0,Davies DR 1977 Heredity 39 153-163
+2611,0,Davies M.S.(1991): Performance of two contrasting morphs of Brachypodium sylvaticum transplanted int
+2614,0,Davis BNK 1973 Journal of Applied Ecology 10 213-237
+2616,0,"Davis, P. H. (editor) (1965-1985). Flora of Turkey and the east Aegean islands (Vol. 1-9). Edin ..."
+2617,0,Davy (1980)
+2618,0,Davy AJ and Bishop GF 1991 Journal of Ecology 79 531-555
+2619,0,"Davy,A.J., G. F. Bishop, C. S. B. Costa 2001 J.Ecol. 89(4) 681‚Äì707 Salicornia L. (Salicornia ..."
+2629,0,"De Frutos, Á., Navarro, T., Pueyo, Y., Alados, C.L., 2015. Inferring Resilience to Fragmentation-Induced Changes in Plant Communities in a Semi-Arid Mediterranean Ecosystem. PLoS ONE 10, e0118837. doi:10.1371/journal.pone.0118837"
+2630,0,"De Groot, Thomas & Wein (1997)"
+2631,0,"De Groot, W.J., Thomas, P.A., Wein, R.W. 1997 Journal of Ecology 85 241-264 Biological Flora of..."
+2634,0,"De Luos, M. (mdla@unizar.es)"
+2636,0,"De Vitis, M., Seal, C. E., Ulian, T., Pritchard, H. W., Magrini, S., Fabrini, G., Mattana, E. ( ..."
+2638,0,DeLuc91
+2639,0,DeLuc95
+2646,0,Debussche1985
+2647,0,Debussche1994
+2649,0,Del Fierro & Pancel 1998
+2650,0,"Del Vecchio, S., Mattana, E., Acosta, A. T., Bacchetta, G. (2012). Seed germination responses t ..."
+2651,0,"Delitti, W., Ferran, A., Trabaud, L., Vallejo, V. R. (2005). Effects of fire recurrence in Quer ..."
+2654,0,Delzon et al. - unpublished
+2657,0,Dengler 1992
+2659,0,Department of Environment and Conservation - Gouve
+2670,0,DiemAlps
+2671,0,DiemEcu
+2674,0,"Diez-Garretas, B., Perena, J., Asensi, A. (2017). Morphological analysis, chorology and ecology ..."
+2677,0,Dixon (1991)
+2678,0,Dixon (1995)
+2679,0,Dixon (2000)
+2680,0,Dixon (2002)
+2681,0,Dixon JM 1982 Journal of Ecology 70 667-684
+2682,0,Dixon JM 1991    personal communication
+2683,0,Dixon JM 1991 Journal of Ecology 79 829-865
+2684,0,"Dixon, J.M. 2000 Journal of Ecology 88 709-726 Biological Flora of the British Isles :"
+2685,0,Dodds JC 1953 Journal of Ecology 41 447-478
+2687,0,Domec & Gartner 2002a
+2688,0,Domec & Gartner 2002b
+2689,0,Domec et al. 2004
+2690,0,Domec et al. 2006a
+2691,0,"Domec et al. 2006b, 2009"
+2692,0,Domec et al. 2008
+2696,0,Domingues et al.  (2007)
+2702,0,"Domonguez, M., Aponte, C., Perez-Ramos, I., Garcoa, L., Villar, R., Maranon, T. (2012). Relatio ..."
+2709,0,"Dooan, Y., Bablar, S. Mert, H. H. (2002). A study on Reseda lutea L. distributed naturally in W ..."
+2710,0,Dormann Carsten.F.(2002): Flowering growth and defence in the two sexes: consequences of herbivore e
+5989,0,"Dostál P, Fischer M, Chytrý M, Prati D (2016) No evidence for larger leaf trait plasticity in ecological generalists compared to specialists. Journal of Biogeography, online in advance of print. http://dx.doi.org/10.1111/jbi.12881"
+2711,0,"Douma, J.C., Bardin, V., Bartholomeus, R.P. and van Bodegom, P.M. (2012), Quantifying the functional responses of vegetation to drought and oxygen stress in temperate ecosystems. Funct Ecol, 26: 1355-1365. doi:10.1111/j.1365-2435.2012.02054.x"
+2712,0,"Doussi, M. A., Thanos, C. A. (1994). Post-fire regeneration of hardseeded plants: ecophysiology ..."
+2713,0,"Doussi, M. A., Thanos, C. A. (2002). Ecophysiology of seed germination in Mediterranean geophyt ..."
+2714,0,"Doussi, M. A., Thanos, C.A. (1997). Ecophysiology of seed germination in composites inhabiting  ..."
+2715,0,"Doust JL, Doust LL 1982 Botanical Journal of the Linnean Society 85 179-194"
+2740,0,Drake 2007
+2789,0,"Duke JA 1981    Handbook of Legumes of World Economic Importance, Plenum Press,"
+2792,0,Dungan (2003)
+2793,0,Dunn AJ 1987 Watsonia 16 430-431
+2794,0,Dunn AJ 1991    personal communication
+2801,0,During et al. (1985)
+2806,0,"Dwyer, J. M., R. J. Hobbs, and M. M. Mayfield. 2014. Specific leaf area responses to environmental gradients through space and time. Ecology 95:399-410"
+2807,0,"Díaz, S., J. G. Hodgson, K. Thompson, M. Cabido, J. H. C. Cornelissen, A. Jalili, G. Montserrat-Martí, J. P. Grime, F. Zarrinkamar, Y. Asri, S. R. Band, S. Basconcelo, P. Castro-Díez, G. Funes, B. Hamzehee, M. Khoshnevi, N. Pérez-Harguindeguy, M. C. Pérez-Rontomé, F. A. Shirvany, F. Vendramini, S. Yazdani, R. Abbas-Azimi, A. Bogaard, S. Boustani, M. Charles, M. Dehghan, L. de Torres-Espuny, V. Falczuk, J. Guerrero-Campo, A. Hynd, G. Jones, E. Kowsary, F. Kazemi-Saeed, M. Maestro-Martínez, A. Romo-Díez, S. Shaw, B. Siavash, P. Villar-Salvador, and M. R. Zak. 2004. The plant traits that drive ecosystems: Evidence from three continents. Journal of Vegetation Science 15:295-304."
+2810,0,E. A. C. L. E. Schelpe (1970) Flora Zambesiaca  Vol. 0 Part 0; Kew Publishing and Flora Zambesi ...
+2811,0,E. J. Cowley & R. K. Brummit (2001) Flora Zambesiaca  Vol. 12 Part 3; Kew Publishing and Flora  ...
+2812,0,E. J. Mendes (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managi ...
+2813,0,E. J. Mendes (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Managi ...
+2814,0,E. J. Mendes (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managi ...
+2815,0,E. J. Mendes and M. P. Vidigal (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora ...
+2816,0,E. Launert (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managing ...
+2817,0,E. Launert (1971) Flora Zambesiaca  Vol. 10 Part 1; Kew Publishing and Flora Zambesiaca Managin ...
+2818,0,E. Launert (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managing ...
+2819,0,E. S. Martins (Trichodesma by R. K. Brummit) (1990) Flora Zambesiaca  Vol. 7 Part 4; Kew Publis ...
+2820,0,ECOFLORA - database of the ecological flora of the british isles
+2827,0,Earle 2007
+2832,0,Ecocraft Database (1999)
+2833,0,Edwards & Diaz 2006
+2834,0,Edwards 2006
+2838,0,Edwards et al. 2002
+2866,0,Elkington TT 1963 Journal of Ecology 51 755-767
+2867,0,Elkington TT 1964 Journal of Ecology 52 709-722
+2868,0,"Elkington TT, Woodell SRJ 1963 Journal of Ecology 51 769-781"
+2881,0,Ellworth and Reich (1993)
+2882,0,Elwes & Henry (1906-13)
+2883,0,Ennajeh et al. 2008
+2885,0,"Enrique, G., Olmo, M., Poorter, H., Ubera, J. L., Villar, R. (2016). Leaf mass per area (LMA) a ..."
+2890,0,"Erdtman G 1952    Pollen Morphology and Plant Taxonomy, Almqvist & Wiksell, Stockholm"
+2893,0,Eriksson O 1991    personal communication
+2894,0,"Eriksson O, Ehrlen J 1991 Oecologia 86 463-470"
+2895,0,Eriksson Ove(2003): Recruitment and life-history traits of sparse plant species in subalpine gr ...
+2896,0,Eriksson Ove(2003): Recruitment and life-history traits of sparse plant species in subalpine grassla
+2903,0,"Ernst, W.,H.,O., and Malloch, A.,J.,C. 1994 Journal of Ecology 82 403-413 Biological Flora of t..."
+2906,0,Ernst1992
+2908,0,Escudero Adrian(2000): Is fire a selective force in pine species? [21]
+2909,0,"Escudero, A., Nunez, Y., Perez-Garcoa, F. (2000). Is fire a selective force of seed size in pin ..."
+2931,0,Estimated from figure in Tutin (1980)
+2934,0,"Everwand G, Fry, EL, Eggers T, Manning P (2014) Seasonal variation in the relationship between plant traits and grassland carbon and water fluxes. Ecosystems 17, 1095-1108"
+2935,0,Ewers & Zimmermann 1984a
+2936,0,Ewers & Zimmermann 1984b
+2937,0,Ewers et al. 2000
+2938,0,Ewers et al. 2004
+2939,0,F. A. Mendoça (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Manag ...
+2940,0,F. K. Kupicha (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Manag ...
+2941,0,F. K. Kupicha (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Manag ...
+2942,0,F. White (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Managing C ...
+2943,0,F. White (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managing C ...
+2944,0,F. White (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managing C ...
+2945,0,F. White and B. T. Styles (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zamb ...
+2946,0,F. White and B. T. Styles (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zamb ...
+2957,0,"Falster DS, Remko A. Duursma, Masae I. Ishihara, Diego R. Barneche, Richard G. FitzJohn, Angelica Våhammar, Masahiro Aiba, Makoto Ando, Niels Anten, Michael J. Aspinwall, Jennifer L. Baltzer, Christopher Baraloto, Michael Battaglia, John J. Battles, Ben Bond-Lamberty, Michiel van Breugel, James Camac, Yves Claveau, Lluís Coll, Masako Dannoura, Sylvain Delagrange, Jean-Christophe Domec, Farrah Fatemi, Wang Feng, Veronica Gargaglione, Yoshiaki Goto, Akio Hagihara, Jefferson S. Hall, Steve Hamilton, Degi Harja, Tsutom Hiura, Robert Holdaway, Lindsay B. Hutley, Tomoaki Ichie, Eric J. Jokela, Anu Kantola, Jeff W. G. Kelly, Tanaka Kenzo, David King, Brian D. Kloeppel, Takashi Kohyama, Akira Komiyama, Jean-Paul Laclau, Christopher H. Lusk, Douglas A. Maguire, Guerric le Maire, Annikki Mäkelä, Lars Markesteijn, John Marshall, Katherine McCulloh, Itsuo Miyata, Karel Mokany, Shigeta Mori, Randall W. Myster, Masahiro Nagano, Shawna L. Naidu, Yann Nouvellon, Anthony P. OGrady, Kevin L. OHara, Toshiyuki Ohtsuka, Noriyuki Osada, Olusegun O. Osunkoya, Pablo Luis Peri, Any Mary Petritan, Lourens Poorter, Angelika Portsmuth, Catherine Potvin, Johannes Ransijn, Douglas Reid, Sabina C. Ribeiro, Scott D. Roberts, Rolando Rodríguez, Angela Saldaña-Acosta, Ignacio Santa-Regina, Kaichiro Sasa, N. Galia Selaya, Stephen C. Sillett, Frank Sterck, Kentaro Takagi, Takeshi Tange, Hiroyuki Tanouchi, David Tissue, Toru Umehara, Hajime Utsugi, Matthew A. Vadeboncoeur, Fernando Valladares, Petteri Vanninen, Jian R. Wang, Elizabeth Wenk, Richard Williams, Fabiano de Aquino Ximenes, Atsushi Yamaba, Toshihiro Yamada, Takuo Yamakura, Ruth D. Yanai, and Robert A. York. 2015. BAAD: a biomass and allometry database for woody plants. Ecology 96:1445.http://dx.doi.org/10.1890/14-1889.1"
+2962,0,Farrell L 1985 Journal of Ecology 73 1041-1053
+2964,0,Fearn GM 1975 Watsonia 10 371-383
+2965,0,Feild & Balun 2008
+2966,0,Feild & Holbrook 2000
+2967,0,Feild et al. 2000
+2968,0,Feild et al. 2001
+2969,0,"Felfoldi E (compiler) 0    Seed Counts, Government of Victoria, Department of Agriculture,"
+5992,0,"Feng Y, van Kleunen M (2016) Phylogenetic and functional mechanisms of direct and indirect interactions among alien and native plants. Journal of Ecology 104(4): 1136–1148. http://dx.doi.org/10.1111/1365-2745.12577"
+2978,0,Fenner M 1983 New Phytologist 95 697-706
+2981,0,"Fernandes, P. (1997). Caracterizacao do combustovel e do comportamento do fogo em comunidades a ..."
+2982,0,"Fernandes, P. (pfern@utad.pt)"
+2983,0,"Fernandez Ales, R., Laffarga, J. M., Ortega, F. (1993). Strategies in Mediterranean grassland a ..."
+2984,0,"Fernandez, C., Vega, J. A., & Fonturbel, T. (2018). Vegetative growth response of Cytisus orome ..."
+2985,0,"Fernandez, C., Vega, J. A., Fonturbel, T. (2013). Shrub resprouting response after fuel reducti ..."
+2988,0,"Fernandez-Santos, B. (belenfs@usal.es)"
+2989,0,"Fernandez-Santos, B., Gomez-Gutierrez, J. M., Martonez-Ruoz, C., Sanchez, C. (1998). Utilizacio ..."
+2990,0,"Fernandez-Santos, B., Martonez, C., Garcoa, J. A., Puerto, A. (2004). Postfire regeneration in  ..."
+2996,0,Field and Mooney (1986)
+2998,0,FieldJasp
+3008,0,Firbank LG 1988 Journal of Ecology 76 1232-1246
+3009,0,Fischer Markus(1997): Responses of rare calcereous grassland plants to elevated CO2: a field experim
+3010,0,Fitter AH 1991    personal communication
+3011,0,"Fitter, A. H. and H. J. Peat 1994. The Ecological Flora Database. Journal of Ecology 82:415-425."
+3021,0,Flora Iberica
+3064,0,"Fonseca, C. R., J. M. Overton, B. Collins, and M. Westoby. 2000. Shifts in trait-combinations along rainfall and phosphorus gradients. Journal of Ecology 88:964-977."
+3065,0,Ford1983
+3067,0,Forestry Commission 2001
+3068,0,Forestry Compendium CAB International http://www.cabi.org/compendia/fc/
+3074,0,"Fort, F., Jouany, C., & Cruz, P. (2012). Root and leaf functional trait relations in Poaceae sp ..."
+3077,0,Foss PJ 1991    personal communication
+3081,0,Franco et al. (2005)
+3083,0,Franks et al. 1995
+3088,0,"Freschet GT, Violle C, Bourget MY, Scherer-Lorenzen M, Fort F. 2018. Allocation, morphology, physiology, architecture: the multiple facets of plant above and belowground responses to resource stress. New Phytologist 219: 1338-1352."
+3092,0,Froend & Drake 2006
+3093,0,"Fry, E.L., Power, S.A. Manning, P. (2014) Trait based classification and manipulation of functional groups in biodiversity-ecosystem function experiments.  Journal of Vegetation Science, 25, 248-261."
+3105,0,G. Cufodontis (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Manag ...
+3106,0,G. V. Pope (1992) Flora Zambesiaca  Vol. 6 Part 1; Kew Publishing and Flora Zambesiaca Managing ...
+3109,0,"Gachet S, Errol Véla, Thierry Tatoni, 2005, BASECO: a floristic and ecological database of Mediterranean French flora. Biodiversity and Conservation 14(4):1023-1034"
+3110,0,Gaffney JE 1991    personal communication
+3121,0,"Galie, M., Gasparri, R., Perta, R. M., Biondi, E., Biscotti, N., Pesaresi, S., Casavecchia, S.  ..."
+3129,0,"Ganatsas, P., Daskalakou, E., Paitaridou, D. (2012). First results on early post-fire successio ..."
+3130,0,"Ganatsas, P., Tsakaldimi, M., Thanos, C. (2008). Seed and cone diversity and seed germination o ..."
+3131,0,"Garcoa Rollan, M. (1983). Claves de la flora de Espana (Penonsula y Baleares). Mundi-Prensa, Ma ..."
+3132,0,"Garcoa-Fayos, P., Cerda , A. (1997). Seed losses by surface wash in degraded Mediterranean envi ..."
+3134,0,Gardner (1977)
+3135,0,Garnier
+3136,0,Garnier E. (1997): Specific leaf area and nitrogen concentration in annual and perennial grass speci
+3138,0,Garnier et al. (1999)
+3139,0,"Garnier, E., Cordonnier, P., Guillerm, J. L., Sonie, L. (1997). Specific leaf area and leaf nit ..."
+3140,0,"Garnier, E., S. Lavorel, P. Ansquer, H. Castro, P. Cruz, J. Dolezal, O. Eriksson, C. Fortunel, H. Freitas, C. Golodets, K. Grigulis, C. Jouany, E. Kazakou, J. Kigel, M. Kleyer, V. Lehsten, J. Leps, T. Meier, R. Pakeman, M. Papadimitriou, V. P. Papanastasis, H. Quested, F. Quetier, M. Robson, C. Roumet, G. Rusch, C. Skarpe, M. Sternberg, J.-P. Theau, A. Thebault, D. Vile, and M. P. Zarovali. 2007. Assessing the effects of land-use change on plant traits, communities and ecosystem functioning in grasslands: A standardized methodology and lessons from an application to 11 European sites. Annals of Botany 99:967-985."
+3143,0,Gartner 1991
+3144,0,Gartner et al. 1990
+3149,0,"Gazol, A., Sangueesa-Barreda, G., Granda, E., Camarero, J. J. (2017). Tracking the impact of dr ..."
+3151,0,"Geertsema, W. 2005 Plant Ecology 178 237-247 Spatial dynamics of plant species in an agricultur..."
+3157,0,Gesing (2002)
+3160,0,"Giarrizzo E., Burrascano S., Chiti T., de Bello F., Leps J., Zavattero L., Blasi C. (2017) Re-visiting historical semi-natural grasslands in the Apennines to assess patterns of changes in plant species composition and functional traits. Applied Vegetation Science 20(2):247-258, doi: 10.1111/avsc.12288"
+3162,0,Gibson C 1991    personal communication
+3163,0,"Gibson, D.J. and Taylor, J. 2005 Journal of Ecology 93 214-226 Biological Flora of the British ..."
+3165,0,Gill1985
+3166,0,"Gimenez-Benavides, L., Escudero, A., Perez-Garcoa, F. (2005). Seed germination of high mountain ..."
+3167,0,Gimingham CH 1991    personal communication
+3171,0,Girard et al 1997
+3176,0,Gladstone1979
+3179,0,Godwin H 1943 Journal of Ecology 31 66-92
+3183,0,"Gomez-Gonzalez, S., Paniw, M., Antunes, K., & Ojeda, F. (2018). Heat shock and plant leachates  ..."
+3184,0,Gomez1998
+3190,0,"Gonzalez-Bartolome, R., Fernandez-Santos, B., Moreiro-Clemente, M. S., Gomez-Gutierrez, J. M. ( ..."
+3191,0,"Gonzalez-Rabanal, F., Casal, M. (1995). Effect of high temperatures and ash on germination of t ..."
+3192,0,"Gonzalez-Varo, J. P. (2010). Fragmentation, habitat composition and the dispersal/predation bal ..."
+3195,0,Goodman PJ et al 1969 Journal of Ecology 57 285-313
+3196,0,"Gorian,F., Pasquini,S., and Daws, M.J 2007 Seed Sci. and Technol 35 508-513 Seed size and chill..."
+3199,0,"Gos P., Loucougaray G., Colace MP., Arnoldi C., Gaucherand S., Dumazel D., Girard L., Delorme S., Lavorel S. (2016) Oecologia 180:1001 doi:10.1007/s00442-016-3551-3"
+3201,0,"Goubitz, S., Nathan, R., Roitemberg, R., Shmida, A., Ne - €™eman, G. (2004). Canopy seed bank s ..."
+3210,0,Grassi et al. (2002)
+3219,0,"Gratani, L., & Varone, L. (2006). Long-time variations in leaf mass and area of Mediterranean e ..."
+3220,0,"Gratani, L., Bombelli, A. (2000). Correlation between leaf age and other leaf traits in three M ..."
+3221,0,"Gratani, L., Bombelli, A. (2001). Differences in leaf traits among Mediterranean broad-leaved e ..."
+3223,0,"Gratani, L., Covone, F., & Larcher, W. (2006). Leaf plasticity in response to light of three ev ..."
+3226,0,"Gray AJ, Scott R 1977 Journal of Ecology 65 699-716"
+3228,0,"Green, W. 2009. USDA PLANTS Compilation, version 1, 09-02-02. (http://bricol.net/downloads/data/PLANTSdatabase/) NRCS: The PLANTS Database (http://plants.usda.gov, 1 Feb 2009). National Plant Data Center: Baton Rouge, LA 70874-74490 USA."
+3232,0,Greene1989
+3233,0,Greene1996
+3236,0,Greig-Smith (1948)
+3237,0,Greig-Smith P 1948 Journal of Ecology 36 339-355
+3240,0,"Griffiths, R.S.  1992 Picea sitchensis   In: Fire Effects Information System, [Online].  U.S. D..."
+3241,0,Grime (1979)
+3242,0,"Grime JP, Hodgson JG, Hunt R 1988    Comparative Plant Ecology, Unwin Hyman, London"
+3243,0,Grime et al. (1981)
+5997,0,"Grime, J. P., J. G. Hodgson, and R. Hunt. 2014. Comparative Plant Ecology: A Functional Approach to Common British Species. Springer."
+3245,0,Grimshaw S 1991    personal communication
+3246,0,"Grivet, D., Climent, J., Zabal-Aguirre, M., Neale, D. B., Vendramin, G. G., Gonzalez-Martonez,  ..."
+3249,0,Gross KL 1984 Journal of Ecology 72 369-387
+3250,0,"Gross RS, Werner PA, Hawthorn WR 1980 Canadian Journal of Plant Science 60 621-634"
+3252,0,Gross et al. (1980)
+3254,0,"Gross, N., Boerger, L., Soriano-Morales, S. I., Bagousse-Pinguet, L., Quero, J. L., Garcoa-Gome ..."
+3255,0,Grosser 1998
+3256,0,Grotkopp Eva(2002): Towards a Causal Explanation of Plant Invasiveness:Seedling Growth and Life-Hist
+3259,0,Grubb PJ 1976 Biological Conservation 10 53-76
+3264,0,"Gruenzweig, J. M., Dumbur, R. (2012). Seed traits, seed-reserve utilization and offspring perfo ..."
+3270,0,"Gubsch M, Buchmann N, Schmid B, Schulze E-D, Lipowsky A, Roscher C (2011) Differential effects of plant diversity on functional trait variation of grass species. Annals of Botany 107, 157-169."
+3275,0,"Guess by MOH (Stace (1991)  ""exceptionally to 18 m"")"
+3276,0,Gulias
+3277,0,Gulias Javier(2003): Relationship between Maximum Leaf Photosynthesis Nitrogen Content and Specific
+3282,0,Gulliver R L 1996 Watsonia 21 202-204
+3283,0,"Guloas, J., Traveset, A. (2012). Altitudinal variation in the reproductive performance of the M ..."
+3287,0,Gunn S.(1999): Specific leaf area in barley: individual leaves versus whole plant[143]
+3298,0,"Gynn EG, Richards AJ 1985 Journal of Ecology 73 1055-1063"
+3299,0,Götzenberger Lars (lars.goetzenberger@ufz.de)
+3300,0,H. D. Ihlenfeldt (1988) Flora Zambesiaca  Vol. 8 Part 3; Kew Publishing and Flora Zambesiaca Ma ...
+3301,0,H. Wild (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Managing Co ...
+3302,0,H. Wild (1961) Flora Zambesiaca  Vol. 1 Part 2; Kew Publishing and Flora Zambesiaca Managing Co ...
+3303,0,H. Wild (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managing Co ...
+3304,0,H. Wild (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Managing Co ...
+3305,0,H. Wild and J. B. Phipps (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambe ...
+3306,0,H. Wild and R. B. Drummond (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zam ...
+3307,0,"HIGUCHI, P.; SILVA, A.C. Araucaria Forest Database. 2013"
+3308,0,"HILL, M.O., PRESTON, C.D. & ROY, D.B. (2004) PLANTATT - attributes of British and Irish Plants: status, size, life history, geography and habitats. Huntingdon: Centre for Ecology and Hydrology."
+3311,0,Hacke & Jansen 2009
+3312,0,Hacke & Sauter 1995
+3313,0,Hacke & Sauter 1996
+3314,0,Hacke & Sperry 2003
+3315,0,Hacke et al. 2000a
+3316,0,Hacke et al. 2000b
+3317,0,Hacke et al. 2001
+3318,0,Hacke et al. 2004
+3319,0,Hacke et al. 2006
+3320,0,Hacke et al. 2007
+3321,0,Hacke et al. 2009
+3322,0,Haeupler & Muer (2000)
+3326,0,"Hajek P, Kurjak D, von Wühlisch G, Delzon S, Schuldt B. 2016. Frontiers in Plant Science 7: 791 ..."
+3327,0,"Hajek P, Leuschner C, Hertel D, Delzon S, Schuldt B. 2014. Tree Physiology 34: 744–756, DOI: 10 ..."
+3328,0,Hall et al. (1988)
+3329,0,Hallwachs1986
+3333,0,Hammerton JL 1967 Weed Research 7 1-21
+3334,0,Hammerton JL 1967 Weed Research 7 331-348
+3340,0,Han et al 2003
+3343,0,Han et al 2009
+3350,0,"Hanley, M. E., Fenner, M. (1997). Seedling growth of four fire-following Mediterranean plant sp ..."
+3353,0,Hao et al. 2008
+3354,0,Hao et al. 2009
+3356,0,Harmer R 1991    personal communication
+3358,0,Harper (1957)
+3359,0,"Harper JL (ed) 1960    The Biology of Weeds, Blackwell, Oxford"
+3360,0,Harper JL 1957 Journal of Ecology 45 289-342
+3361,0,"Harper JL 1966    In: Reproductive Biology and Taxonomy of Vascular Plants, ed. Hawkes JG,"
+3364,0,Harris & Lovell (1980)
+3367,0,"Harvey HJ, Meredith TC 1981    In: The Biological Aspects of Rare Plant Conservation, ed. H Synge,"
+3368,0,Haslam SM 1972 Journal of Ecology 60 585-610
+3373,0,Hawker DM 1991    personal communication
+3394,0,"Hegazy, A. K., El Amry, M. I. (1998). Leaf temperature of desert sand dune plants: perspectives ..."
+3395,0,Hegi (1906-1978)
+3396,0,"Hegi G 1979    Illustrierte Flora von Mittel-Europa BD. 6 Angiospermae,"
+3397,0,"Hegi G 1981    Illustrierte Flora von Mitteleuropa, Band III, Angiospermae,"
+3398,0,"Hegi G 1987    Illustrierte Flora von Mitteleuropa, Spermatophyta, Band VI,"
+3399,0,Hegi I Vol. 1
+3400,0,Hegi II Vol. 4/3
+3401,0,Hegi II Vol. 5/1
+3402,0,Hegi II Vol. 5/2
+3403,0,Hegi II Vol. 5/3
+3404,0,Hegi II Vol. 5/4
+3405,0,Hegi II Vol. 6/1
+3406,0,Hegi II Vol. 6/2A
+3407,0,Hegi III Vol. 3/1
+3408,0,Hegi III Vol. 4/2B
+3409,0,Hegi III Vol. 5/2B
+3412,0,"Hellqvist et al., 1974"
+3413,0,"Helsen K, Matsushima H, Somers B, Honnay O (2021) A trait-based approach across the native and invaded range to understand plant invasiveness and community impact. Oikos, in press. https://doi.org/10.1111/oik.08034"
+3414,0,"Helsen K, Smith SW, Brunet J, et al (2018) Impact of an invasive alien plant on litter decomposition along a latitudinal gradient. Ecosphere 9:e02097. doi: 10.1002/ecs2.2097"
+3415,0,"Helsen K, Van Cleemput E, Bassi L, Graae BJ, Somers B, Blonder B & Honnay O (2020) Inter- and intraspecific trait variation shape multidimensional trait overlap between two plant invaders and the invaded communities. Oikos, 129(5): 677–688."
+3534,0,Hepp & Gurk [cited 2007]
+3535,0,Hepper FN 1956 Journal of Ecology 44 693-700
+3537,0,"Hernandez, E., Pausas, J., Vilagrosa, A. (2011). Leaf physiological traits in relation to respr ..."
+3539,0,Herppich et al. (2002)
+3540,0,"Herranz, J.M., Copete, E., Ferrandis, P. (2013). Non-deep complex morphophysiological dormancy  ..."
+3541,0,"Herranz, J.M., Copete, M.A., Ferrandis, P. (2013). Environmental regulation of embryo growth, d ..."
+3542,0,"Herranz, J.M., Ferrandis, P., Martonez-Duro, E. (2010). Seed germination ecology of the threate ..."
+3543,0,Herrera J 1992 Plant Systematics and Evolution 179 245-255
+3544,0,"Herrera, C. M. (1987). Vertebrate-dispersed plants of the Iberian Peninsula: a study of fruit c ..."
+3545,0,"Herrranz Sanz, J.M.H., Carreno, E.C., Carreno, M.a.C., Gotor, P.F. (2015). Germination ecology ..."
+3546,0,"Herz, K., Dietz, S., Haider, S., Jandt, U., Scheel, D. & Bruelheide, H. (2017): Drivers of intraspecific trait variation of grass and forb species in German meadows and pastures. – Journal of Vegetation Science 28: 705–716. Doi: 10.1111/jvs.12534. Herz, K., Dietz, S., Haider, S., Jandt, U., Scheel, D. & Bruelheide, H. (2017): Predicting individual plant performance in grasslands. – Ecology and Evolution 7: 8958–8965. DOI: 10.1002/ece3.3393"
+3550,0,Hewett DG 1964 Journal of Ecology 52 723-735
+3551,0,Hickey1999
+3553,0,"Hickler, T. 1999. Plant functional types and community characteristics along environmental gradients on Öland's Great Alvar (Sweden) Masters Thesis, University of Lund, Sweden."
+3554,0,Hickman 1993
+3557,0,Higgins1999
+3558,0,Hiirsalmi H 1969 Annales Botanici Fennici 6 119-173
+3559,0,HikoJap
+3560,0,HikoMala
+3561,0,Hikosaka (2002)
+3563,0,Hikosaka and Shigeno 2009 Oecologia
+3564,0,Hikosaka et al 2007 Tree Physiol
+3571,0,Hill et al. (1974)
+3572,0,"Hill, D.J. and Price, B. 2000 Journal of Ecology 88 354-365 Biological Flora of the British Isles :"
+3573,0,"Hipp, A.L., Glasenhardt, M.-C., Bowles, M.L., Garner, M., Scharenbroch, B.C., Williams, E.W., Barak, R.S., Byrne, A., Ernst, A.R., Grigg, E., Midgley, M.G., Wagreich, H., and Larkin, D.J. 2018. Effects of Phylogenetic Diversity and Phylogenetic Identity in a Restoration Ecology Experiment. In Phylogenetic Diversity: Applications and Challenges in Biodiversity Science. Edited by R.A. Scherson and D.P. Faith. Springer International Publishing, Cham. pp. 189–210. doi:10.1007/978-3-319-93145-6_10"
+3579,0,Hoch G.(2003): Non-structural carbon compounds in temperate forest trees [26]
+3590,0,"Hodgson, J. G., Santini, B. A., Montserrat Marti, G., Royo Pla, F., Jones, G., Bogaard, A., Cha ..."
+3592,0,"Hoeber S, Leuschner C, Köhler L, Arias-Aguilar D, Schuldt B. 2014. Forest Ecology and Managemen ..."
+3595,0,Hoffmann 1991
+3596,0,Hogan
+3600,0,Holbrook2000
+3616,0,Hoppes1988
+3617,0,"Horna-de-Zimmermann, JV (2001)"
+3618,0,Horrill AD 1972 Journal of Ecology 60 235-244
+3623,0,Hoshizaki1999
+3624,0,Hotta et al. 1989. A decade dynamics of equatrial forest system in Sumatra
+3629,0,Howarth & Williams (1968)
+3630,0,"Howarth SE, Williams JT 1968 Journal of Ecology 56 585-595"
+3631,0,"Howarth SE, Williams JT 1972 Journal of Ecology 60 573-584"
+3632,0,Howe1985
+3636,0,Hubbard et al.
+3638,0,"Hughes M, Headley A 1996 The Naturalist 121 3-10"
+3639,0,Hukin et al. 2005
+3640,0,Hultine et al. 2006
+3641,0,Hume et al. (1983)
+3642,0,Hume1986
+3644,0,Humphries et al. 1990
+3645,0,"Hunt, Richard S.  1993    Flora of North America Editorial Committee (eds.)"
+3646,0,Hurka & Haase (1982)
+3647,0,Hutchings & Price (1999)
+3648,0,"Hutchings, M.J., and Price, E.A.C. 1999 Journal of Ecology 87 347-364 Biological Flora of the B..."
+3649,0,Hutchinson & Seymour (1982)
+3650,0,Hutchinson & Thomas (1996)
+3651,0,Hutchinson (1968)
+3652,0,"Hutchinson CS, Seymour GB 1982 Journal of Ecology 70 887-901"
+3653,0,Hutchinson TC 1967 New Phytologist 66 439-453
+3654,0,Hutchinson TC 1968 Journal of Ecology 56 901-911
+3658,0,I. Friis (1991) Flora Zambesiaca  Vol. 9 Part 6; Kew Publishing and Flora Zambesiaca Managing C ...
+3659,0,I. Nordal & C. Zimudzi (2001) Flora Zambesiaca  Vol. 12 Part 3; Kew Publishing and Flora Zambes ...
+3660,0,I. la Croix & P.J. Cribb (1998) Flora Zambesiaca  Vol. 11 Part 2; Kew Publishing and Flora Zamb ...
+3661,0,I. la Croix and P.J. Cribb (1995) Flora Zambesiaca  Vol. 11 Part 1; Kew Publishing and Flora Za ...
+3676,0,Intermediate between F. pratense & Lolium pratense
+3677,0,Intermediate btw aff & expansa
+3678,0,Iovi et al. 2009
+3680,0,Isaac1930
+3683,0,"Isik, K. (1986). Altitudinal variation in Pinus brutia Ten.: seed and seedling characteristics. ..."
+3686,0,Ivimey-Cook RB 1959 Journal of Ecology 47 697-706
+3687,0,J. F. M. Cannon (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Man ...
+3688,0,J. F. M. Cannon (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Man ...
+3689,0,J. G. Garcia (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managi ...
+3690,0,J. P. M. Brenan (1988) Flora Zambesiaca  Vol. 9 Part 1; Kew Publishing and Flora Zambesiaca Man ...
+3691,0,J. Paiva and I. Nogueira (1990) Flora Zambesiaca  Vol. 7 Part 4; Kew Publishing and Flora Zambe ...
+3692,0,J.P.M. Brenan (1970) Flora Zambesiaca  Vol. 3 Part 1; Kew Publishing and Flora Zambesiaca Manag ...
+3694,0,Jackel (1999)
+3697,0,Jacobsen et al. 2005
+3698,0,Jacobsen et al. 2007a
+3699,0,Jacobsen et al. 2007c
+3700,0,Jacobsen et al. 2008
+3701,0,Jacobsen et al. 2009
+3702,0,"Jacquemart, Anne-Laure 1996 Journal of Ecology 84 771-785 Biological Flora of the British Isles"
+3703,0,"Jacquemart, Anne-Laure 1997 Journal of Ecology 85 381-396 Biological Flora of the British Isles"
+3704,0,"Jacquet, K., Prodon, R. (2009). Measuring the postfire resilience of a bird-vegetation system:  ..."
+3709,0,Jaggli B 1992 Ber Geobot Inst ETH 58 86-100
+3717,0,Janzen1976
+3718,0,Jarbeau et al. 1995
+3719,0,Jayasek
+3722,0,Jensen & Gutekunst (2003)
+3723,0,Jensen (2004)
+3726,0,Jermy et al. (1982)
+3727,0,Jermy et al. (1982) - same as C. pulicaris
+3732,0,John Lewis (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Managing ...
+3738,0,Jones & Turkington (1986)
+3739,0,Jones (1944)
+3740,0,Jones (1959)
+3745,0,Jones DA 1991    personal communication
+3746,0,"Jones DA, Turkington R 1986 Journal of Ecology 74 1185-1212"
+3747,0,Jones E. W. (1944): Biological flora of the British Isles: Acer L.
+3748,0,Jones EW 1944 Journal of Ecology 32 215-252
+3749,0,"Jones V, Richards PW 1954 Journal of Ecology 42 639-650"
+3750,0,"Jones V, Richards PW 1956 Journal of Ecology 44 300-316"
+3754,0,JoseGill
+3766,0,Jurik86
+3769,0,Jäger & Werner (2000)
+3770,0,"Jäger & Werner (2002), Vol. 4"
+3773,0,"Kabiel, H. F., Hegazy, A. K., Lovett-Doust, L., Al-Rowaily, S. L., Al Borki, A. E. N. S. (2016) ..."
+3774,0,"Kabzems, R. EP 1133 Aspen foliar Sierra / Fort Nelson. BC Ministry of Forests, Lands and Natura ..."
+3777,0,"Kadis, C., Georghiou, K. (2010). Seed dispersal and germination behavior of three threatened en ..."
+3778,0,"Kadis, C., Kounnamas, C., Georghiou, K. (2010). Seed germination and conservation of endemic, r ..."
+3779,0,Kahmen (unpublished)
+3782,0,Kalisz1999
+3783,0,"Kaplan Z., Danihelka J., Chrtek J. jun., Kirschner J., Kubát K., Štech M. & Št&#283;pánek J. (eds) (2019): Klí&#269; ke kv&#283;ten&#283; &#268;eské republiky [Key to the flora of the Czech Republic]. Ed. 2. Academia, Praha."
+3786,0,"Karbstein K, Tomasello S, Prinz K. Desert-like badlands and surrounding (semi-)dry grasslands of Central Germany promote small-scale phenotypic and genetic differentiation in Thymus praecox. Ecology and Evolution 2019;9:14066–14084. https://doi.org/10.1002/ece3"
+3790,0,Karrenberg Sophie(2003): Phenotypic trade-offs in the sexual reproduction of salicaceae from flood p
+3795,0,"Kattenborn, T., & Schmidtlein, S. (2019). Radiative transfer modelling reveals why canopy reflectance follows function. Scientific reports, 9(1), 6541."
+3796,0,"Kattenborn, T., Fassnacht, F. E., & Schmidtlein, S. (2018). Differentiating plant functional types using reflectance: which traits make the difference? Remote Sensing in Ecology and Conservation, 1–15. http://doi.org/10.1002/rse2.86"
+3802,0,"Kattge, J., W. Knorr, T. Raddatz, and C. Wirth. 2009. Quantifying photosynthetic capacity and its relationship to leaf nitrogen content for global-scale terrestrial biosphere models. Global Change Biology 15:976-991."
+3803,0,Kavanagh et al. 1999
+3805,0,Kay QON 1971 Journal of Ecology 59 623-636
+3806,0,"Kay QON, Harrison J 1970 Journal of Ecology 58 877-888"
+3807,0,"Kay, Q.,O.,N. 1994 Journal of Ecology 82 681-697 Biological Flora of the British Isles :"
+3808,0,"Kazakou, E., D. Vile, B. Shipley, C. Gallet, and E. Garnier. 2006. Co-variations in litter decomposition, leaf traits and plant growth in species from a Mediterranean old-field succession. Functional Ecology 20:21-30."
+3809,0,"Kazakou, E., Vile, D., Shipley, B., Gallet, C., Garnier, E. (2006). Co-variations in litter dec ..."
+3810,0,"Kazanci, D.D. (2014). Determination of post-fire germination properties of Mediterranean plants ..."
+3811,0,"Kazanis, D., Arianoutsou, M., Andriopoulos, P. (dkazanis@biol.uoa.gr)"
+3812,0,"Kazanis, D., Arianoutsou, M., Andriopoulos, P. (dkazanis@biol.uoa.gr)."
+3824,0,Keller Franziska(2003): The Role of Photoperiodism in Alpine Plant Development [35]
+3828,0,Kelly (1989A)
+3831,0,"Kempel A, Chrobock T, Fischer M, Rohr RP & van Kleunen M (2013) Determinants of plant establishment success in a multispecies introduction experiment with native and alien species. Proceedings of the National Academy of Sciences 110:12727-12732"
+3839,0,Keurink
+3861,0,"Khalil, M. I., Gibson, D. J., Baer, S. G. & Willand, J. E. 2018. Functional diversity is more sensitive to biotic filters than phylogenetic diversity during community assembly. Ecosphere, Art: e02164. Doi: 10.1002/ecs2.2164"
+3871,0,Kirchner et al. (1904 ff.)
+3872,0,Kirchner et al. (1930)
+3873,0,"Kirkup, D., P. Malcolm, G. Christian, and A. Paton. 2005. Towards a digital African Flora. Taxon 54:457-466."
+3876,0,Kitajima
+3889,0,Kjellsson1985
+3890,0,Kjorup Rasmussen Kristine (2004): Poor sexual reproduction on the distribution limit of the rar ...
+6009,0,"Kleyer M, Bekker RM, Knevel IC, et al. 2008. The LEDA Traitbase: a database of life-history traits of the Northwest European flora . Journal of Ecology 96: 1266-1274."
+3893,0,"Kleyer, M., R. M. Bekker, I. C. Knevel, J. P. Bakker, K. Thompson, M. Sonnenschein, P. Poschlod, J. M. van Groenendael, L. Klimes, J. Klimesova, S. Klotz, G. M. Rusch, Hermy, M. , D. Adriaens, G. Boedeltje, B. Bossuyt, A. Dannemann, P. Endels, L. Götzenberger, J. G. Hodgson, A.-K. Jackel, I. Kühn, D. Kunzmann, W. A. Ozinga, C. Römermann, M. Stadler, J. Schlegelmilch, H. J. Steendam, O. Tackenberg, B. Wilmann, J. H. C. Cornelissen, O. Eriksson, E. Garnier, and B. Peco. 2008. The LEDA Traitbase: a database of life-history traits of the Northwest European flora. Journal of Ecology 96:1266-1274."
+3894,0,Klinkhamer & de Jong (1993)
+3895,0,"Klinkhamer PGL, de Jong TJ 1993 Journal of Ecology 81 177-191"
+3896,0,Klinkhamer1988
+3901,0,"Knuth P 1908    Handbook of Flower Pollination, Volume 2 (trans Ainsworth Davis JR),"
+3902,0,"Knuth P 1909    Handbook of Flower Pollination Volume 3 (trans Ainsworth Davis JR),"
+3914,0,Koike
+3915,0,"Koike, F. 2001. Plant traits as predictors of woody species dominance in climax forest communities. Journal of Vegetation Science 12: 327-336"
+3917,0,Koike 2001. J. Veg. Sci.
+3918,0,Koike et al. 1990. Vegetation
+3919,0,Kolb & Davis 1994
+3920,0,Kolb & Sperry 1999
+3923,0,Kollmann & Grubb (2002)
+3924,0,"Kollmann, J., Peter J. Grubb 2002 Journal of Ecology 90(6) 1044‚Äì1070 Viburnum lantana L. and ..."
+3925,0,"Komac B, C Pladevall, M Domenech and R Fanlo (2014) Functional diversity and grazing intensity in sub-alpine and alpine grasslands in Andorra. Applied Vegetation Science Doi: 10.1111/avsc.12119"
+3926,0,Komarov2003
+3927,0,Komarov2004
+3928,0,Komarov2005
+3929,0,Komarov2007
+3930,0,Komarov2008
+3931,0,Konings Henk(1989): Growth characteristics nutrient allocation and photosynthesis of Carex species f
+3938,0,KornerNZ
+3939,0,Korsmo (1935)
+3941,0,"Kotowska M, Hertel D, Abou Rajab Y, Barus H, Schuldt B (2015). Frontiers in Plant Science 6: 19 ..."
+3942,0,"Kotowska M, Hertel D, Abou Rajab Y, Barus H, Schuldt B. 2015. Frontiers in Plant Science 6: 191 ..."
+3943,0,"Koutsovoulou, K., Daws, M. I., Thanos, C. A. (2014). Campanulaceae: a family with small seeds t ..."
+3950,0,Kruse [cited 2007]
+3955,0,Kudo96
+3956,0,KudoCorn
+3960,0,Kuppers
+3961,0,"Kuppers, 1984"
+3967,0,"Kurt, Y., Frampton, J., Isik, F., Landgren, C., Chastagner, G. (2016). Variation in needle and  ..."
+3970,0,Kästner et al. (2001)
+3974,0,Kühner (unpublished)
+3975,0,L. vulgare + 1 m
+3977,0,LC Floridata.com 1996
+3978,0,LEDA
+3979,0,"La Pierre, KJ and Smith, MD. (2015) Functional trait expression of grassland species shift with short- and long-term nutrient additions. Plant Ecology 216: 307 doi:10.1007/s11258-014-0438-4"
+3980,0,"Laakili, A., Belkadi, B., Gaboun, F., Yatrib, C., Makhloufi, M., El Antry, S., Medraoui, L., La ..."
+3981,0,Lack A 1992    personal communication
+3985,0,Lal_etal
+3986,0,Laman1996
+3988,0,Lamont1985
+3989,0,LamontSA
+3990,0,LamontWA
+3992,0,Langan et al. 1997
+3997,0,"Laughlin, D. C., J. J. Leppert, M. M. Moore, and C. H. Sieg. 2010. A multi-trait test of the leaf-height-seed plant strategy scheme with 133 species from a pine forest flora. Functional Ecology 24:493-501."
+4000,0,Lavergne Sébastian(2003): Do rock endemic and widespread plant species differ under the Leaf-He ...
+4001,0,Lavergne Sébastian(2003): Do rock endemic and widespread plant species differ under the Leaf-Height-
+4004,0,"Lazaro-Nogal, A., Matesanz, S., Hallik, L., Krasnova, A., Traveset, A., Valladares, F. (2016).  ..."
+4006,0,LeRoux (1999)
+4007,0,Leaf length (CTW)
+4008,0,"Leather, S. 1996 Journal of Ecology 84 125-132 Biological Flora of the British Isles"
+4014,0,Lee et al. (1991)
+4015,0,Lee et al. (2005)
+4016,0,LeeCedar
+4018,0,Lee_NZ
+4020,0,Lehmann & Rebele (1994)
+4029,0,Levin1968
+4030,0,Lewin (1948)
+4032,0,"Lhotsky B., Anikó Csecserits, Bence Kovács, Zoltán Botta-Dukát: New plant trait records of the Hungarian flora"
+4034,0,Li Bo(2001): Effects of light quantity and quality on growth and reproduction of a clonal sedge  Cyp
+4038,0,Li et al. 2009
+4042,0,"Li, Y. and Shipley, B. (2018) Community divergence and convergence along experimental gradients of stress and disturbance. Ecology, 99: 775-781. doi:10.1002/ecy.2162"
+4048,0,Liebenow & Liebenow (1981)
+4051,0,"Lin Y-S, Medlyn BE, Duursma RA, Prentice IC, Wang H, Baig S, Eamus D, De Dios VR, Mitchell P, Ellsworth DS, De Beeck MO, Wallin G, Uddling J, Tarvainen L, Linderson M-L, Cernusak LA, Nippert JB, Ocheltree TW, Tissue DT, Martin-StPaul NK, Rogers A, Warren JM, De Angelis P, Hikosaka K, Han Q, Onoda Y, Gimeno TE, Barton CVM, Bennie J, Bonal D, Bosc A, Löw M, Macinins-Ng C, Rey A, Rowland L, Setterfield SA, Tausz-Posch S, Zaragoza-Castells J, Broadmeadow MSJ, Drake JE, Freeman M, Ghannoum O, Hutley LB, Kelly JW, Kikuzawa K, Kolari P, Koyama K, Limousin J-M, Meir P, Da Costa ACL, Mikkelsen TN, Salinas N, Sun W, Wingate L, (2015) Optimal stomatal behaviour around the world. Nature Climate Change 5(5): 459-464 DOI: 10.1038/NCLIMATE2550"
+4055,0,Linton et al. 1998
+4056,0,Linton&Nobel 1999
+4057,0,Linton&Nobel 2001
+4058,0,Lisci Marcello(1996): Structur and function of the elaiosome in some angiosperm species [191]
+4059,0,Lisci1997
+4090,0,"Llorens, L., Penuelas, J., Filella, I. (2003). Diurnal and seasonal variations in the photosynt ..."
+4092,0,"Lloret, F. (Francisco.Lloret@uab.es)"
+4093,0,Lo Gullo & Salleo 1993
+4094,0,Lodge (1959)
+4096,0,"Lopez Gonzalez, G. (2001). Los arboles y arbustos de la Penonsula Iberica e Islas Baleares. Mun ..."
+4097,0,Lopez Josefa(2000): Production and morphology of fruit and seeds in Genisteae (Fabaceae) of south-we
+4098,0,Lopez et al. 2005
+4099,0,"Lopez, J., Devesa, J. A., Ruiz, T., Ortega-Olivencia, A. (1999). Seed germination in Genisteae  ..."
+4106,0,"Lorite, J., Ruiz-Girela, M., Castro, J. (2007). Patterns of seed germination in Mediterranean m ..."
+4107,0,"Losapio G, De la Cruz M, Escudero A, Schmid B & Schöb C. 2018. The assembly of a plant network in alpine vegetation. Journal of Vegetation Science, 29, 999-1006"
+4109,0,"Louault, F., V. D. Pillar, J. Aufrere, E. Garnier, and J. F. Soussana. 2005. Plant traits and functional types in response to reduced disturbance in a semi-natural grassland. Journal of Vegetation Science 16:151-160."
+6020,0,"Loughnan D, Gilbert B (2017) Trait-mediated community assembly: distinguishing the signatures of biotic and abiotic filters. Oikos, online in advance of print. http://dx.doi.org/10.1111/oik.03945"
+4115,0,Lu et al. 1996
+4116,0,Luftensteiner (1982)
+4118,0,"Luis-Calabuig, E., Tarrega, R., Alonso, I. (1996). Seedling regeneration of two Cistus species  ..."
+4120,0,"Luna B., Moreno, J. M. (Belen.Luna@uclm.es)"
+4121,0,"Luna B., Perez, B., Fernandez-Gonzalez, F., Moreno, J. M. (2004). Sensivitity to green, safe li ..."
+4122,0,Lusk
+4123,0,Lusk and Reich (2000)
+4136,0,Lynn & Waldren (2003)
+4138,0,Löve & Löve (1961)
+4139,0,"Lübbe T, Schuldt B, Leuschner C. 2017. Tree Physiology 37: 456-468, DOI: 10.1093/treephys/tpw095."
+4140,0,"M O Hill, C D Preston & D B Roy 2004   73pp PLANTATT - Attributes of British and Irish Plants: ..."
+4141,0,M. A. Diniz (1988) Flora Zambesiaca  Vol. 8 Part 3; Kew Publishing and Flora Zambesiaca Managin ...
+4142,0,"M. Anand, K. Ma, A. Okonski (2003) The Science of the Total Environment 311, 247–259"
+4143,0,M. L. Gonçalves (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Man ...
+4144,0,M. Thulin (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managing  ...
+4145,0,M.A. Diniz (1997) Flora Zambesiaca  Vol. 9 Part 2; Kew Publishing and Flora Zambesiaca Managing ...
+4146,0,MDC
+4147,0,MDNR
+4148,0,"MENCUCCINI M., 2003. The ecological significance of long distance water transport: short-term regulation and long-term acclimation across plant growth forms. Plant, Cell and Environment, 26:163-182."
+4149,0,MOBOT
+4150,0,MOH personal observation;  biggest in Cambridge to 2.3 m
+4151,0,MOH personal observation;  height of 250 cm in books is extreme (see also German website)
+4160,0,Machado & Tyree 1994
+4161,0,Macinnis-Ng in prep
+4163,0,Mack1995
+4165,0,"Madrigal, J. 2005. Regeneracion natural de Pinus pinaster Ait. tras grandes incendios forestale ..."
+4166,0,"Madrigal, J., Hernando, C., Vega, J. A., Martonez, E.,  Guijarro, M., Doez, C., Perez-Gorostiag ..."
+4169,0,Maherali & DeLucia 2000
+4170,0,Maherali et al. 2006
+4171,0,Maherali et al. 2009
+4172,0,Maier 1999
+4173,0,Maier et al. 1998
+4174,0,Mair1973
+4177,0,Makowski R. M. D. (1989): The biology of Canadian weeds. 91. Malva pusilla Sm. (=M. rotundifolia L.)
+4178,0,Malik & Vanden Born (1988)
+4179,0,"Mallik, A. and St-Martin, P. 2013. Kalmia angustifolia leaf traits from Newfoundland. Lakehead  ..."
+4180,0,Malloch AJM 1991    personal communication
+4184,0,Maranon T.(1993): Physiological-Basis and Ecological Significance of the Seed Size and Relative Grow
+4187,0,Margaret J. and J. F. M. Cannon (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flor ...
+4188,0,Maria Leonor Gonçalves (1987) Flora Zambesiaca  Vol. 8 Part 1; Kew Publishing and Flora Zambesi ...
+4189,0,MarinMed
+4198,0,"Marques, I., Draper, D. (2012). Seed germination and longevity of autumn-flowering and autumn-s ..."
+4199,0,"Marsden-Jones EM, Turrill WB 1957    The Bladder Campions, The Ray Society, London"
+4200,0,Marshall JK 1968 Oikos 19 206-216
+4207,0,Martin-StPaul et al 2012
+4209,0,Martinez-Vilalta & Piñol 2002
+4210,0,Martinez-Vilalta et al. 2002
+4214,0,"Martonez, E., Madrigal, J., Hernando, C., Guijarro, M., Vega, J. A., Perez-Gorostiaga, P., Font ..."
+4215,0,"Martonez, I., Garcoa, D., Obeso, J. (2007). Allometric allocation in fruit and seed packaging c ..."
+4216,0,Martínez-Vilalta et al. 2009
+6025,0,"Marx HE, Giblin DE, Dunwiddie PW, Tank DC (2016) Deconstructing Darwin’s naturalization conundrum in the San Juan Islands using community phylogenetics and functional traits. Diversity and Distributions 22(3): 318–331. http://dx.doi.org/10.1111/ddi.12401"
+4219,0,"Masse J., Prescott C.E., Müller C. and Grayston S.J. (2016) ""Gross nitrogen transformation rate ..."
+4222,0,"Mateo, G., Crespo, M. B. (1990). Claves para la flora valenciana. Promocio de Cultura Valencian ..."
+4226,0,"Maw MG, Thomas AG, Stahevitch 1985 Canadian Journal of Plant Science 65 389-400"
+4227,0,"Mayland-Quelhorst, E., Föller, J., and Wissemann, V. 2012 Journal of Ecology 100 561-576 Biolog..."
+4228,0,Mayr & Zimmermann unpublished
+4229,0,Mayr & Zublasing unpublished
+4230,0,"Mayr and Sperry, submitted"
+4231,0,Mayr et al. 2002
+4232,0,"Mayr et al. 2002, Mayr et al. 2006"
+4233,0,Mayr et al. 2003 b; Mayr et al. 2006
+4234,0,Mayr et al. 2003a
+4235,0,"Mayr et al. 2003b, Mayr et al. 2006"
+4236,0,Mayr et al. 2006
+4237,0,"Mayr et al., 2003c"
+4238,0,"Mayr et al., submitted"
+4239,0,Mazer Susan(1989): Ecological taxonomic and life history correlates of seed mass among Indiana dunes
+4241,0,McCanny1987
+4243,0,McClintock D 1991    personal communication
+4245,0,McEvoy1987
+6030,0,"McHugh N, Edmondson JL, Gaston KJ, Leake JR, O’Sullivan OS (2015) Modelling short-rotation coppice and tree planting for urban carbon management – a city-wide analysis. Journal of Applied Ecology 52(5): 1237–1245. http://dx.doi.org/10.1111/1365-2664.12491"
+4248,0,McNaughton & Harper (1964)
+4253,0,McVean DN 1953 Journal of Ecology 41 447-466
+4254,0,Mediavil
+4256,0,Mediavilla Sonia(2003): Relative growth rate of leaf biomass and leaf nitrogen content in several me
+4259,0,"Mediavilla, S., Escudero, A. (2003). Relative growth rate of leaf biomass and leaf nitrogen con ..."
+4265,0,"Medlyn, B. E., F.-W. Badeck, D. G. G. De Pury, C. V. M. Barton, M. Broadmeadow, R. Ceulemans, P. De Angelis, M. Forstreuter, M. E. Jach, S. Kellomäki, E. Laitat, M. Marek, S. Philippot, A. Rey, J. Strassemeyer, K. Laitinen, R. Liozon, B. Portier, P. Roberntz, K. Wang, and P. G. Jarvis. 1999. Effects of elevated CO2 on photosynthesis in European forest species: a meta-analysis of model parameters. Plant, Cell and Environment 22:1475-1495."
+6032,0,"Meers, T.L., Kasel, S., Bell, T.L., Enright, N.J. 2010. Conversion of native forest to exotic Pinus radiata plantation: response of understorey plant composition using a plant functional trait approach. Forest Ecology and Management, in press."
+4267,0,Meikle (1984)
+4268,0,"Meikle (1984) - ""sometimes 30-35 m"""
+4269,0,Meikle (1984) - average of subspecies
+4271,0,Meinzer et al. 2003
+4272,0,Meinzer et al. 2008
+4280,0,Melcher et al. 2001
+4281,0,Melcher et al. 2003
+4282,0,"Meletiou-Christou, M. S., & Rhizopoulou, S. (2017). Leaf functional traits of four evergreen sp ..."
+4283,0,"Melito, S., La Bella, S., Martinelli, F., Cammalleri, I., Tuttolomondo, T., Leto, C., Fadda, A. ..."
+4284,0,Mencuccini & Comstock 1997
+4285,0,Mencuccini & Comstock 1999
+4286,0,Mencuccini et al 1997
+4296,0,Merryweather J 1991    personal communication
+4297,0,"Merryweather, J. and Holl, M.Field Studies 1992  8 101-188 The Fern Guide"
+4298,0,"Mesleard, F., Lepart, J. (1991). Germination and seedling dynamics of Arbutus unedo and Erica a ..."
+4300,0,Metcalfe (1950)
+4301,0,"Metcalfe, D. J. 2005 Journal of Ecology 93 632-648 Biological Flora of the British Isles:"
+4303,0,"Metz, J., Liancourt, P., Kigel, J., Harel, D., Sternberg, M., Tielboerger, K. (2010). Plant sur ..."
+4304,0,Meziane D.(1999): Interacting determinats of specific leaf area in 22 herbaceous species: effects of
+4305,0,Meziane Driss(2001): Direct and Indirect Relationships Between Specific Leaf Area Leaf Nitrogen and
+4314,0,Midgely
+4325,0,"Milla & Reich 2011 Annals of Botany 107: 455–465, 2011."
+6033,0,"Milla R, Morente-López J, Alonso-Rodrigo JM, Martín-Robles N, Chapin III FS (2014) Shifts and disruptions in resource-use trait syndromes during the evolution of herbaceous crops. Proceedings of the Royal Society B 281(1793): 20141429. http://dx.doi.org/10.1098/rspb.2014.1429"
+4329,0,"Milla, R. N., Maestro-Martonez, M., Montserrat-Marto, G. (2004). Seasonal branch nutrient dynam ..."
+4332,0,"Miller JED, Ives AR, Harrison SP, Damschen EI (2018) Early&#8208; and late&#8208;flowering guilds respond differently to landscape spatial structure. J Ecol. 106:1033–1045. https://doi.org/10.1111/1365-2745.12849"
+4333,0,"Minden V, Deloy A, Volkert AM, Leonhardt SD, Pufal G (2017) Antibiotics impact plant traits, even at small concentrations. Annals of Botany Plants 9:1-19. doi.org/10.1093/aobpla/plx010"
+4338,0,"Minden Vanessa, Michael Kleyer (2011): Testing the effect–response framework: key response and effect traits determining above-ground biomass of  salt marshes. Journal of Vegetation Science 22: 387-401"
+4339,0,"Minden Vanessa, Sandra Andratschke, Janina Spalke, Hanna Timmermann, Michael Kleyer (2012): Plant trait–environment relationships in salt marshes: Deviations from predictions by ecological concepts. Perspectives in Plant Ecology, Evolution and Systematics, 14: 183-192"
+4342,0,"Mira, S., Arnal, A., Perez-Garcoa, F. (2017). Habitat-correlated seed germination and morpholog ..."
+4343,0,Miranda et al. unpublished
+4345,0,Mitchell
+4351,0,"Mitchell ND, Richards AJ 1979 Journal of Ecology 67 1087-1096"
+4352,0,Mitchell et al. 2008
+4353,0,Mitchell et al. 2009
+4354,0,"Mitchell, A. 1976   414 pp. A field Guide to Trees of Britain and Northern Europe"
+4356,0,Mittlebach & Gross (1984)
+4357,0,Miyanishi & Cavers (1980)
+4358,0,Miyanishi et al. (1991)
+4359,0,Miyazawa
+4368,0,"Moles, A. T., D. S. Falster, M. R. Leishman, and M. Westoby. 2004. Small-seeded species produce more seeds per square metre of canopy per year, but not per individual per lifetime. Journal of Ecology 92:384-396."
+6035,0,"Molinari NA, D'Antonio CM (2013) Structural, compositional and trait differences between native and non-native dominated grassland patches. Functional Ecology 28(3): 745-754. http://dx.doi.org/10.1111/1365-2435.12206"
+4384,0,Mooney81
+4385,0,MooneySA
+4389,0,Moore (1975)
+4390,0,"Moore DM 1982    Flora Europaea Check-list and Chromosome Index, Cambridge University"
+4391,0,"Moravec, J. (1990). Regeneration of NW African Pinus halepensis forests following fire. Vegetat ..."
+4393,0,"Moreira, B., Tavsanoglu, C., Pausas, J. G. (2012). Local versus regional intraspecific variabil ..."
+4397,0,"Morris, D.M. 2014. Tree growth response data set from Ontario’s black spruce long-term soil pro ..."
+6037,0,"Mottet M, DeBlois J, Perron M (2015) High genetic variation and moderate to high values for genetic parameters of Picea abies resistance to Pissodes strobi. Tree Genetics & Genomes 11: 58. http://dx.doi.org/10.1007/s11295-015-0878-6"
+4400,0,Mukerji SK 1936 Journal of Ecology 24 38-81
+4402,0,MulkeyBCI
+4404,0,"Muller, S. C., G. E. Overbeck, J. Pfadenhauer, and V. D. Pillar. 2007. Plant functional types of woody species related to fire disturbance in forest-grassland ecotones. Plant Ecology 189:1-14."
+4405,0,Mulligan & Findlay (1974)
+4406,0,Mulligan & Munro (1981)
+4407,0,"Mullins PH, Marks TC 1987 Journal of Ecology 75 1037-1048"
+4412,0,"Murru, V., Santo, A., Piazza, C., Hugot, L., Bacchetta, G. (2015). Seed germination, salt stres ..."
+4414,0,Myerscough & Whitehead (1966)
+4415,0,Myerscough (1980)
+4416,0,Myerscough PJ 1980 Journal of Ecology 68 1047-1074
+4419,0,"Müller, 2005; Müller et. al., 2007"
+4420,0,"Müller, 2005; Overbeck, 2005; Overbeck et. al. 2006; Müller et. al., 2007; Overbeck and Pfadenh ..."
+4421,0,Müller-Schneider (1986)
+4422,0,N. K. B. Robson (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Man ...
+4423,0,N. K. B. Robson (1961) Flora Zambesiaca  Vol. 1 Part 2; Kew Publishing and Flora Zambesiaca Man ...
+4424,0,N. K. B. Robson (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Man ...
+4425,0,N. K. B. Robson (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Man ...
+4426,0,N. K. Robson (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Managi ...
+4427,0,NAU Forestry Collection
+4428,0,NPS
+4438,0,Nardini et al. 2003
+4441,0,"Nathan, R., Ne'eman, G. (2000). Serotiny, seed dispersal and seed predation in Pinus halepensis ..."
+4442,0,"Nathan, R., Safriel, U. N., Noy-Meir, I., Schiller, G. (1999). Seed release without fire in Pin ..."
+4444,0,"Navarro, L. Guitian, J. (2003). Seed germination and seedling survival of two threatened endemi ..."
+4445,0,"Navarro-Cano, J. A., Rivera, D., Barbera, G. G. (2009). Induction of seed germination in Cistus ..."
+4446,0,"Navarro-Cano, J. A., Rodriguez, D. A., Goberna, M., Verdu, M., data from Crevillent, Alicante.  ..."
+4447,0,"Navarro-Cano, J. A., Rodriguez, D. A., Goberna, M., Verdu, M., data from Sierra Minera, La Unio ..."
+4448,0,"Navarro-Cano, J. A., Rodriguez, D. A., Goberna, M., Verdu, M., data from eastern Spain. Email:  ..."
+4449,0,"Navarro-Cano, J. A., Schwienbacher, E., Sanchez-Balibrea, J., Erschbamer, B. (2017). The role o ..."
+4450,0,"Navas, M. L., Moreau-Richard, J. (2005). Can traits predict the competitive response of herbace ..."
+4451,0,"Navas, M.-L., Roumet, C., Bellmann, A., Laurent, G., Garnier, E. (2010). Suites of plant traits ..."
+4452,0,Naylor (1972)
+4453,0,Nearctica.com Inc. 1999
+4454,0,Nelson
+6041,0,"Nidzgorski DA, Hobbie SE (2016) Urban trees reduce nutrient leaching to groundwater. Ecological Applications 26(5): 1566-1580 http://dx.doi.org/10.1002/15-0976"
+4464,0,NiinEsto
+4465,0,NiinTart
+4472,0,Niinemets Ülo(1999): Energy requirement for foliage formation is not constant along canopy ligh ...
+4473,0,Niinemets Ülo(2003): Leaf structure vs. nutrient relationship vary with soil onditions in temperate
+4478,0,"Nilsen et al., 1983"
+4480,0,Nitta
+4486,0,Noble JC 1982 Journal of Ecology 70 867-886
+4487,0,Noble JC 1991    personal communication
+4500,0,"Núñez-Florez, R., U. Pérez-Gómez, and F. Fernández-Méndez. 2019. Functional diversity criteria for selecting urban trees. Urban Forestry & Urban Greening 38:251–266. https://doi.org/10.1016/j.ufug.2019.01.005"
+4503,0,ORIGINALPS
+4504,0,Oberdorfer (1994)
+4505,0,Ockendon DJ 1968 Journal of Ecology 56 871-882
+4509,0,"Oeztuerk, M., Celik, A., Guevensen, A., Hamzaoglu, E. (2008). Ecology of tertiary relict endemi ..."
+4512,0,Ogle et al 2009
+4517,0,Ohkawara1994
+4521,0,Oleksyn
+4528,0,Olivares
+4529,0,"Oliveira, A. C., Pereira, J. S., Correia, A. V. (2000). A silvicultura do pinheiro bravo. Centr ..."
+4530,0,Oliver J 1987 BSBI News 47 23-25
+4531,0,Oliveras et al. 2003
+4534,0,"Olson ME, Rosell JA, Martínez-Pérez C, León-Gómez C, Fajardo A, Isnard S, Cervantes-Alcayde M-A, Echeverría A, Figueroa-Abúndiz, Segovia-Rivas A, et al. in press. Xylem vessel diameter-shoot length scaling: ecological significance of porosity types and other traits. Ecological Monographs"
+4551,0,"Ordonez, J. C., P. M. van Bodegom, J. P. M. Witte, R. P. Bartholomeus, J. R. van Hal, and R. Aerts. 2010. Plant Strategies in Relation to Resource Supply in Mesic to Wet Environments: Does Theory Mirror Nature? American Naturalist 175:225-239."
+4553,0,OsadaTho
+4554,0,"Osem, Y., Konsens, I., Perevolotsky, A., Kigel, J. (2007). Soil seed bank and seedling emergenc ..."
+4555,0,"Osem, Y., Perevolotsky, A., Kigel, J. (2006). Size traits and site conditions determine changes ..."
+4559,0,"O’Reilly&#8208;Nugent, A, Wandrag, EM, Catford, JA, Gruber, B, Driscoll, D, Duncan, RP. Measuring competitive impact: Joint&#8208;species modelling of invaded plant communities. J Ecol. 2019; 00: 1– 11. https://doi.org/10.1111/1365-2745.13280"
+4560,0,"P. D Carey, L Farrell 2002 Journal of Ecology 90(1)  206‚Äì218 Himantoglossum hircinum"
+4561,0,P. Duvigneaud (1961) Flora Zambesiaca  Vol. 1 Part 2; Kew Publishing and Flora Zambesiaca Manag ...
+4562,0,P. Goldblatt (1993) Flora Zambesiaca  Vol. 12 Part 4; Kew Publishing and Flora Zambesiaca Manag ...
+4563,0,P. H. Raven (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managin ...
+4564,0,P. Taylor (1960) Flora Zambesiaca  Vol. 1 Part 1; Kew Publishing and Flora Zambesiaca Managing  ...
+4565,0,"PAKEMAN, R.J., BROOKER, R.W., KARLEY, A.J., NEWTON, A.C., MITCHELL, C., HEWISON, R.L., POLLENUS, J., GUY, D.C. & SCHÖB, C. (2020) Increased crop diversity reduces the functional space available for weeds. Weed Research, 60, 121-131."
+4567,0,Packham JR 1983 Journal of Ecology 71 975-997
+4568,0,Page (1997)
+4569,0,"Page, C. N. 1997   pp. 540 The Ferns of Britain and Ireland"
+4575,0,"Palacio, S., Millard, P., Montserrat-Marto, G. (2006). Aboveground biomass allocation patterns  ..."
+4576,0,"Palacio, S., Montserrat-Marto,  G. (sarap@ipe.csic.es, gmmarti@ipe.csic.es)"
+4577,0,"Palacio, S., Montserrat-Marto, G., Ferrio, J. P. (2017). Water use segregation among plants wit ..."
+4601,0,"Pan, Y, Cieraad, E, van Bodegom, PM. Are ecophysiological adaptive traits decoupled from leaf economics traits in wetlands? Funct Ecol. 2019; 33: 1202– 1210. https://doi.org/10.1111/1365-2435.13329"
+4602,0,Panetta FD 1985 Weed Research 25 301-309
+4604,0,"Papavassiliou, S., Arianoutsou, M., Thanos, C. A. (1994). Aspects of the reproductive biology o ..."
+4609,0,Parnell JAN 1985 Journal of Ecology 73 341-358
+4613,0,"Parra, A., & Moreno, J. M. (2018). Drought differentially affects the post-fire dynamics of see ..."
+4615,0,Parsons A.N.(1994): Growth responses of four sub-Arctic dwarf shrubs to simulated environmental chan
+4616,0,"Partridge, J.W. 2001 Journal of Ecology 89 487-501 Biological Flora of the British Isles :"
+4617,0,Passos1996
+4623,0,"Paula, S., Pausas, J. (2011). Root traits explain different foraging strategies between resprou ..."
+4624,0,"Paula, S., Pausas, J. G. (2006). Leaf traits and resprouting ability in the Mediterranean basin ..."
+4626,0,"Pausas J. G., Paula, S. (juli.g.pausas@uv.es, http://www.uv.es/jgpausas/)"
+4627,0,"Pausas, J. G., Verdu, M. (2008). Fire reduces morphospace occupation in plant communities. Ecol ..."
+4630,0,Pearcy (1982)
+4631,0,"Pearson MC, Rogers JA 1962 Journal of Ecology 50 501-513"
+4633,0,"Peco B., de Pablos I., Traba J. , & Levassor C. (2005) The effect of grazing abandonment on species composition and functional traits: the case of dehesa  Basic and Applied Ecology, 6(2): 175-183"
+4634,0,"Peco B., de Pablos I., Traba J. , & Levassor C. (200Azcárate, P.M., Sanchez A.M., Arqueros, L.  ..."
+4635,0,"Peco B., de Pablos I., Traba J. , & Levassor C. (Peco, B., Carmona, C., De Pablos, I.and Azcára ..."
+4643,0,Pelham J et al 1984 Proceedings of the Royal Society of Edinburgh 85B 27-41
+4646,0,"Peman, J., Navarro, R. M., Nicolas, J. L., Prada, M. A., Serrada, R. (2012). Produccion y manej ..."
+4656,0,"Perea, A. J., Garrido, J. L., & Alcántara, J. M. (2021). Plant functional traits involved in the assembly of canopy–recruit interactions. Journal of Vegetation Science, 32(1), e12991"
+4657,0,"Pereira Coutinho, A. X. (1974). Flora de Portugal. Verlag von J. Cramer, Lehre, Germany."
+4659,0,Peres1997
+4662,0,"Perez-Fernandez, M. A., Calvo-Magro, E., Montanero-Fernandez, J., Oyola-Velasco, J. A. (2006).  ..."
+4663,0,"Perez-Garcia, F. (2009). Germination characteristics and intrapopulation variation in carob (Ce ..."
+4664,0,"Perez-Garcoa, F. (1997). Germination of Cistus ladanifer seeds in relation to parent material.  ..."
+4666,0,"Perez-Ramos, I. M., Maranon, T. (2009). Effects of waterlogging on seed germination of three Me ..."
+4667,0,"Perring F (ed) 1974    The Flora of a Changing Britain, WE Classey Ltd, Berkshire"
+4669,0,Peterken & Lloyd (1967)
+4670,0,"Peterken GF, Lloyd PS 1967 Journal of Ecology 55 841-858"
+4671,0,Peterson et al. (1999)
+4678,0,Pfitzenmeyer (1962)
+4679,0,Pfitzenmeyer CDC 1962 Journal of Ecology 50 235-245
+4680,0,PhD Jens Kattge (2002)
+4681,0,PhD Thesis Brian Matlana
+4682,0,PhD Uwe Grueters (2000)
+4685,0,"Phillips et al., 2001"
+4686,0,Pickford1929
+4696,0,Piggin CM 1978 Weed Research 18 83-87
+4699,0,Pinder1995
+4701,0,Pita et al 2003
+4702,0,Pita et al. 2005
+4703,0,"Pittermann et al. 2006a, b"
+4704,0,Pittermann et al. unpublished
+4706,0,Plants For A Future 1996
+4708,0,Platt1977
+4709,0,Pluess Andrea(2005): Seed weight increases with altitude in the Swiss Alps between related species b
+4711,0,"Polunin, O. 1969 Flowers of Europe  662 Oxford University Press"
+4721,0,Poorter Hendrik(1998): Photosynthetic nitrogen-use efficiency of species that differ inherently in s
+4731,0,PoorterDJ
+4733,0,Poot & Veneklaas (unpublished)
+4738,0,"Poschlod, P., M. Kleyer, A. K. Jackel, A. Dannemann, and O. Tackenberg. 2003. BIOPOP - a database of plant traits and Internet application for nature conservation. Folia Geobotanica 38:263-271."
+4739,0,"Poschlod, unpublished (2003)"
+4741,0,Poulton John(2002): Costs of canalization and plasticity in response to neighbors in Brassica rapa [
+4743,0,Prado
+4746,0,Pratt & Black 2006
+4747,0,"Pratt et al. 2007a, b"
+4750,0,"Prentice, I.C., Meng, T., Wang, H., Harrison, S.P., Ni, J., Wang, G., 2011. Evidence for a universal scaling relationship of leaf CO2 drawdown along a moisture gradient. New Phytologist 190: 169–180"
+4751,0,Preston & Sell (1989) - leaf length plus extra to allow canopy height
+4752,0,Preston (1995)
+4753,0,Preston (1995);  terrestrial size estimated by MOH from picture in Preston (1995)
+4757,0,Price B 1991    personal communication
+6054,0,"Price CA, Wright IJ, Ackerly DD, Niinemets Ü, Reich PB, Veneklaas EJ (2014) Are leaf functional traits “invariant” with plant size, and what is “invariance” anyway? Functional Ecology 28(6): 1330-1343. http://dx.doi.org/10.1111/1365-2435.12298"
+4760,0,"Prieto, I., Querejeta, J. I., Segrestin, J., Volaire, F., & Roumet, C. (2018). Leaf carbon and  ..."
+4761,0,Prime CT 1954 Journal of Ecology 42 241-248
+4762,0,"Prince SD, Carter RN 1977 Watsonia 11 331-338"
+4763,0,Prior
+4764,0,Prior & Eamus 2000
+4772,0,Proctor MCF 1960 Journal of Ecology 48 243-253
+4773,0,Proctor MCF 1965 Watsonia 6 177-187
+4774,0,Prospect: The Wood Database Version 2.1
+4776,0,Pruyn et al 2005
+4777,0,"Puentes, A., Basanta, M. (2002). Architecture of Ulex europaeus: Changes in the vertical distri ..."
+4784,0,"Purcell, A. S. T., W. G. Lee, A. J. Tanentzap, and D. C. Laughlin. 2019. Fine root traits are correlated with flooding duration while aboveground traits are related to grazing in an ephemeral wetland. Wetlands 39(2): 291-302."
+4785,0,PyanTad
+4786,0,PyanUral
+6059,0,"Pérez-de-Lis G, Olano JM, Rozas V, Rossi S, Vázquez-Ruiz RA, García-González I (2016) Environmental conditions and vascular cambium regulate carbon allocation to xylem growth in deciduous oaks. Functional Ecology, online in advance of print. http://dx.doi.org/10.1111/1365-2435.12789"
+4794,0,Quero et al. unpublished
+4797,0,"Quested, H. M., J. H. C. Cornelissen, M. C. Press, T. V. Callaghan, R. Aerts, F. Trosien, P. Riemann, D. Gwynn-Jones, A. Kondratchuk, and S. E. Jonasson. 2003. Decomposition of sub-arctic plants with differing nitrogen economies: A functional role for hemiparasites. Ecology 84:3209-3221."
+4798,0,QuestedCornelissen
+4799,0,"Quevedo, L., Arnan, X., Rodrigo, A. (2015). Post-fire forestry management improves fruit weight ..."
+4800,0,Quilici and Medina (1998)
+4802,0,R. B. Drummond (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and Flora Zambesiaca Mana ...
+4803,0,R. Fernandes (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca Managi ...
+4804,0,R. Fernandes (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managi ...
+4805,0,R. Ross (1983) Flora Zambesiaca  Vol. 7 Part 1; Kew Publishing and Flora Zambesiaca Managing Co ...
+4806,0,"R. W. Brooker, B. ?Ö. Carlsson, T. V. Callaghan 2001 Journal of Ecology 89(6) 1072‚Äì1095 Carex..."
+4807,0,R. and A. Fernandes (1978) Flora Zambesiaca  Vol. 4 Part 0; Kew Publishing and Flora Zambesiaca ...
+4810,0,RICHARD J. TOFTS 2004 Journal of Ecology 92(4) 720‚Äì731 Geranium purpureum
+4812,0,Rabinowitz1979
+4814,0,"Raevel, V., Violle, C., & Munoz, F. (2012). Mechanisms of ecological succession: insights from plant functional strategies. Oikos, 121(11): 1761–1770. doi:10.1111/j.1600-0706.2012.20261.x Raevel, V., Munoz, F., Pons, V., Renaux, A., Martin, A., & Thompson, J.D. (2013). Changing assembly processes during a primary succession of plant communities on Mediterranean roadcuts. Journal of Plant Ecology, 6(1):19-28. https://doi.org/10.1093/jpe/rts011"
+4815,0,Rafn (1915)
+4821,0,Randall & Thornton (1996)
+4822,0,"Randall, R.E. 2003 Journal of Ecology 91 325-340 Biological Flora of the British Isles:"
+4823,0,"Randall, R.E. 2004 Journal of Ecology 92 361-369 Biological Flora of the British Isles :"
+4824,0,"Randall, R.E., and Thornton, G. 1996 Journal of Ecology 84 475-485 Biological Flora of the Brit..."
+4825,0,Randall1974
+4826,0,"Raspe, O., Findlay, C.,Jacquemart, A.-L. 2000 Journal of Ecology 88 910-930 Biological Flora of..."
+4828,0,Ratter JA 1986 Notes from the Royal Botanic Garden Edinburgh 43 283-297
+4833,0,Reader RJ 1993 Journal of Ecology 81 169-175
+4836,0,Reekie E.G.(1991): The effect of reproduction on canopy structure allocation and growth in Oenothera
+4837,0,Reich
+4838,0,Reich Peter B.(1998): Relationship of leaf dark respiration to leaf nitrogen specific leaf area and
+4840,0,Reich et al. (1995)
+4841,0,Reich et al. (1998)
+4842,0,Reich et al. (1999 and 1998)
+4848,0,"Reichenau, T. G., Korres, W., Schmidt, M., Graf, A., Welp, G.,  Meyer, N., Stadler, A., Brogi, C., Schneider, K. (2020) A comprehensive dataset of vegetation states, fluxes of matter and energy, weather, agricultural management, and soil properties from intensively monitored crop sites in western Germany. Earth System Sciences Data, 12, doi:10.5194/essd-12-2333-2020"
+4859,0,"Reyes, O., Casal, M. (1998). Are the dominant species in N.W. Spain fire-prone?. Pages 177-188  ..."
+4860,0,"Reyes, O., Casal, M. (2001). The influence of seed age on germinative response to the effects o ..."
+4861,0,"Reyes, O., Casal, M., Trabaud, L. (1997). The influence of population, fire and time of dissemi ..."
+4864,0,Rich (1991)
+4865,0,"Rich (1991) - half stem length, procumbent"
+4866,0,Rich (1991) - leaf length
+4867,0,"Rich (1991), one half stem length because procumbent"
+4868,0,Rich TCG 1991    personal communication
+4871,0,Richards AJ 1972 Watsonia (supplement) 9 1-141
+4872,0,Richards PW 1943 Journal of Ecology 31 51-59
+4880,0,"Richardson, D. M., Rundel, P. W. (1998). Ecology and biogeography of Pinus: an introduction. Pa ..."
+4881,0,Richens RH 1947 Journal of Ecology 34 209-226
+4882,0,Ricklefs
+4887,0,Ripullone et al. (2003)
+4888,0,Ritchie (1956)
+4889,0,Ritchie JC 1954 Journal of Ecology 42 623-628
+4890,0,Ritchie JC 1955 Journal of Ecology 43 39-45
+4891,0,Ritchie JC 1955 Journal of Ecology 43 701-708
+4892,0,Ritchie JC 1958 Journal of Ecology 44 291-299
+6063,0,"Robinson KM, Hauzy C, Loeuille N, Albrectsen BR (2015) Relative impacts of environmental variation and evolutionary history on the nestedness and modularity of tree-herbivore networks. Ecology and Evolution 5(14): 2898-2915. http://dx.doi.org/10.1002/ece3.1559"
+4897,0,"Rodroguez-Echeverroa, S., Perez-Fernandez, M. A. (2001). Light and nutrients availability deter ..."
+4898,0,"Rodroguez-Garcoa, A., Marton, J. A., Lopez, R., Mutke, S., Pinillos, F., Gil, L. (2015). Influe ..."
+6065,0,"Roe AD, MacQuarrie CJK, Gros-Louis M, Simpson JD, Lamarche J, Beardmore T, Thompson SL, Tanguay P, Isabel N (2014) Fitness dynamics within a poplar hybrid zone: II. Impact of exotic sex on native poplars in an urban jungle. Ecology and Evolution 4(10): 1876-1889. http://dx.doi.org/10.1002/ece3.1028"
+4905,0,Roloff & Bärtels 2006
+4906,0,Ronsheim1994
+4909,0,"Rosalino, L. M., Rosa, S., Santos-Reis, M. (2010). The role of carnivores as Mediterranean seed ..."
+4910,0,Rose F 1948 Journal of Ecology 36 366-377
+4911,0,"Rose, R.J., Bannister, P. and Chapman, S.B. 1996 Journal of Ecology 84 617-628 Biological Flora..."
+4912,0,Rosette Fernandes and A. Fernandes (1966) Flora Zambesiaca  Vol. 2 Part 2; Kew Publishing and F ...
+4913,0,"Rossi C., Kneubuehler M.,Schuetz M.,Shaepman M.E., Haller R.M.,Risch A.C. (2020) From local to regional: Functional diversity in differently managed alpine grasslands.Remote Sensing of Environment, Volume 236, 111415, DOI: 10.1016/j.rse.2019.111415"
+4917,0,"Royal Botanic Gardens Kew 2008    Seed Information Database (SID), Version 7.1."
+4918,0,Royal Botanic Gardens Kew Richmond Surrey TW9 3AB UK (http://www.kew.org)
+4928,0,"Rumsey FJ, Jury SL 1991 Watsonia 18 257-295"
+4930,0,"Ruoz de la Torre, J., Ceballos, L. (1979). arboles y arbustos de la Espana peninsular. Servici ..."
+4931,0,Rushton B 1992    personal communication
+4939,0,S. Carter & L.C. Leach (2001) Flora Zambesiaca  Vol. 9 Part 5; Kew Publishing and Flora Zambesi ...
+4941,0,S. Kativu (2001) Flora Zambesiaca  Vol. 12 Part 3; Kew Publishing and Flora Zambesiaca Managing ...
+4944,0,Saatveredelung (2002)
+4948,0,Sagar & Harper (1961)
+4949,0,Sagar & Harper (1964)
+4950,0,"Sagar GR, Harper JL 1964 Journal of Ecology 52 189-221"
+4952,0,Saha et al. 2009
+4953,0,"Saladin, B. (2013). Diversify or specialize: Disturbances influence trait evolution in Pinus. Z ..."
+4959,0,Salisbury (1942)
+4960,0,Salisbury (1961)
+4961,0,"Salisbury E 1952    Downs and Dunes, G Bell and Sons Ltd, London"
+4962,0,"Salisbury E 1964    Weeds and Aliens, Collins, London"
+4963,0,Salisbury E 1974 Proceedings of the Royal Society of London B 186 83-88
+4964,0,Salisbury E 1975 Proceedings of the Royal Society of London B 188 183-188
+4965,0,Salisbury E 1976 Proceedings of the Royal Society of London B 192 323-329
+4966,0,"Salisbury EJ 1942    The Reproductive Capacity of Plants, G Bell and Sons Ltd, London"
+4967,0,Salisbury EJ 1963 Watsonia 5 368-376
+4968,0,Salisbury EJ 1967 Annals of Botany 31 699-712
+4969,0,Salisbury EJ 1967 Kew Bulletin 21 139-149
+4970,0,Salisbury EJ 1969 Watsonia 7 25-39
+4971,0,Salisbury EJ 1972 Watsonia 9 33-37
+4975,0,Salleo & Lo Gullo 1989
+4976,0,Salleo et al. 1996
+4978,0,"Same as A. a-n (Page, 1997)"
+4979,0,Same as J. bufonius
+4980,0,Same as K. spuria
+4981,0,Same as P. cambricum (H&T 1996)
+4982,0,Same as R. nast-aquat
+4986,0,"Sandel, B., J. D. Corbin, and M. Krupa. 2011. Using plant functional traits to guide restoration: a case study in California coastal grassland. Ecosphere 2(2):art23. doi:10.1890/ES10-00175.1"
+4987,0,Sangsing et al. 2003
+4990,0,"Santana, V. M., Baeza, M. J., Vallejo, V. R. (2011). Fuel structural traits modulating soil tem ..."
+4996,0,Santiago et al. 2004
+5000,0,"Santo, A., Mattana, E., Bacchetta, G. (2015). Inter- and intra-specific variability in seed dor ..."
+5001,0,"Santo, A., Mattana, E., Frigau, L., Bacchetta, G. (2014) Light, temperature, dry after-ripening ..."
+5002,0,"Santo, A., Mattana, E., Hugot, L., Spinosi, P., Bacchetta, G. (2014). Seed germination and surv ..."
+5003,0,"Saracino, A., Bellino, A., Allevato, E., Mingo, A., Conti, S., Rossi, S., Bonamoni, G., Carputo ..."
+5009,0,"Saura-Mas, S., Shipley, B., Lloret, F. (2009). Relationship between post-fire regeneration and  ..."
+5020,0,Schaal1980
+5021,0,"Schall P, Lödige C, Beck M, Ammer C (2012) Biomass allocation to roots and shoots is more sensitive to shade and drought in European beech than in Norway spruce seedlings. Forest Ecology and Management 266: 246-253"
+5022,0,Scharfe 2007
+5026,0,Scherff1994
+5028,0,Schlich (1910)
+5030,0,Schmitt1985
+5031,0,Scholz et al. 2006
+5032,0,Scholz et al. 2007
+5033,0,Scholz et al. 2008
+5035,0,"Schroeder-Georgi, T., Wirth, C., Nadrowski, K., Meyer, S. T., Mommer, L. and Weigelt, A. (2016), From pots to plots: hierarchical trait-based prediction of plant performance in a mesic grassland. J Ecol, 104: 206–218. doi:10.1111/1365-2745.12489"
+5036,0,"Schuldt B, Leuschner C, Brock N, Horna V. 2013. Tree Physiology 33: 161-174, DOI: 10.1093/treep ..."
+5037,0,"Schuldt B, Leuschner C, Brock N, Horna V. 2013. Tree Physiology 33: 161-174, DOI: 10.1093/treephys/tps122"
+5038,0,Schulze
+5040,0,Schulze et al. (1994)
+5042,0,"Schumann K, Leuschner C, Schuldt B. 2019. Trees-Structure and Function, DOI: 10.1007/s00468-019 ..."
+5048,0,"Schweingruber, F.H., Landolt, W.: The Xylem Database. Swiss Federal Research Institute WSL Updated (2005)"
+5050,0,"Schwintzer CR, Ostrofsky A 1989 Canadian Journal of Forest Research 19 1105-1109"
+5051,0,Schädler et al. (2003)
+5052,0,Schütt et al 2002
+5053,0,Schütt et al 2004
+5055,0,"Schütt et al. 1994, Enzyklopädie der Holzgewächse"
+5057,0,Schütz (2002)
+5059,0,"Scott A 1989    The ecology and conservation of Meadow Clary (Salvia pratensis L.),"
+5060,0,"Scott GAM, Randall RE 1976 Journal of Ecology 64 1077-1091"
+5061,0,"Scuderi, D., Gregorio, R., Toscano, S., Cassaniti, C., & Romano, D. (2010). Germination behavio ..."
+5062,0,"Sealy JR, Webb DA 1950 Journal of Ecology 38 223-236"
+5065,0,Seiler et al 2007
+5069,0,"Seligman, N. G., Henkin, Z. (2000). Regeneration of a dominant Mediterranean dwarf-shrub after  ..."
+5070,0,Sell & Murrell (1996)
+5071,0,Sell & Murrell (1996) - half leaf length
+5072,0,Sell & Murrell (1996) - leaf length
+5073,0,Sell & Murrell (1996) - scape length
+5074,0,Sell & Murrell 1996 - 70% of lf length
+5075,0,Sell (draft)
+5076,0,Sell (draft) - leaf length
+5077,0,Sell (draft) = Butcher (1961)
+5082,0,"Shamsi SRA, Whitehead FH 1974 Journal of Ecology 62 279-290"
+5083,0,"Sharma N, Koul P, Koul AK 1992 Plant Systematics and Evolution 181 1-9"
+5087,0,"Shater, Z., de-Miguel, S., Kraid, B., Pukkala, T., Palaho, M. (2011). A growth and yield model  ..."
+5090,0,Sheppard (1991)
+5091,0,Sheppard AW 1991 Journal of Ecology 79 235-258
+5099,0,Shipley
+5100,0,"Shipley B, Parent M 1991 Functional Ecology 5 111-118"
+5101,0,Shipley B.(2002): Trade-offs between net assimilation rate and specific leaf area in determining rel
+5108,0,Shirreffs DA 1991    personal communication
+5112,0,Sidhu (1971)
+5113,0,"Siefert, A. 2012. Spatial patterns of functional divergence in old-field plant communities. Oikos 121: 907-914"
+5114,0,"Siefert, A., Fridley, J.D., and Ritchie, M.E. 2014. Community functional responses to soil and climate at multiple spatial scales: when does intraspecific variation matter? PLOS ONE 9: e111189"
+5117,0,Simmonds NW 1945 Journal of Ecology 33 117-143
+5118,0,Simmonds NW 1946 Journal of Ecology 33 295-307
+5125,0,Sinha1992
+5126,0,"Skene, K.,R., Sprent, J., I., Raven, J., A., Herdman L. 2000 Journal of Ecology 88 1079-1094 Bi..."
+5127,0,"Skourou, P. C., Arianoutsou, M. (2004). Patterns of seed dispersal in three co-occurring Cistus ..."
+5128,0,"Skourti, E., Thanos, C. A. (2015). Seed afterripening and germination photoinhibition in the ge ..."
+5132,0,Small
+5141,0,Snow & Snow (1988)
+5142,0,"Snow B, Snow D 1988    Birds and Berries, T and AD Poyser, Calton"
+5145,0,Sobey (1981)
+5146,0,Sobey DG 1981 Journal of Ecology 69 311-335
+5149,0,Sobrado 1996
+5150,0,SobradoC
+5151,0,SobradoM
+5159,0,"Sosinski, 2000; Pillar and Sosinski, 2003; Sosinski and Pillar, 2004; Sosinski, 2005"
+5162,0,Source data from Carl von Ossietzky university of Oldenburg Landscape Ecology Group DE (Kunzman ...
+5163,0,Source data from Carl von Ossietzky university of Oldenburg Landscape Ecology Group DE (Kunzmann) E-
+5164,0,Source data from Carl von Ossietzky university of Oldenburg Landscape Ecology Group DE (Kühner) Corr
+5165,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Aarnes) correspondi ...
+5166,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Aarnes) corresponding ad
+5167,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Rusch) E-Mail: Grac ...
+5168,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Rusch) E-Mail: Graciela.
+5169,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Wilmann) E-Mail: (b ...
+5170,0,Source data from Norwegian Institute for Nature Resaerch NINA-Trondheim NO (Wilmann) E-Mail: (bodil.
+5171,0,Source data from University of Copenhagen Department of Ecology Section of Botany DK (Kollmann) E-Ma
+5172,0,Source data from University of Groningen Community and Conservation Ecology Group NL (Steendam) Corr
+5173,0,Source data from University of Regensburg  Chair of Botany DE (Jackel) E-Mail: auc.jackel@t-online.d
+5174,0,Source data from University of Regensburg Chair of Botany DE (Gesing) corresponding adress: peter.po
+5175,0,Source data from University of Regensburg Chair of Botany DE (Kahmen) E-Mail: S.Kahmen@gmx.de
+5176,0,Source data from University of Regensburg Chair of Botany DE (Römermann) E-Mail: roemermann@em.uni-f
+5177,0,Source data from University of Sheffield Dept. of Animal and Plant Sciences UK (Thompson) E-Mail: ke
+5181,0,Sparks & Black 1999
+5182,0,Sparling JH 1968 Journal of Ecology 56 883-899
+5185,0,"Spasojevic, M. J. and K. N. Suding. 2012. Inferring community assembly mechanisms from functional diversity patterns: the importance of multiple assembly processes. Journal of Ecology 100:652-661."
+5187,0,Specht
+5190,0,Sperry & Saliendra 1994
+5191,0,Sperry et al. 2007
+5192,0,Springer (2005)
+5195,0,Stace (1961)
+5196,0,Stace (1991)
+5197,0,Stace (1991) - 'often much less than 80'
+5198,0,"Stace (1991) - ave of ssp. nigra, segetalis"
+5199,0,Stace (1991) - average for subspp.
+5200,0,"Stace (1991) - biggest ones in Cambridge to 2.0 m (MOH, personal observation)"
+5201,0,Stace (1991) - floating stems
+5202,0,Stace (1991) - floating stems as U. stygia
+5203,0,Stace (1991) - half max shoot length
+5204,0,Stace (1991) - leaf length
+5205,0,Stace (1991) - mean of thickness and diam
+5206,0,Stace (1991) - petiole length
+5207,0,Stace (1991) - petiole length (extreme) & peduncle
+5208,0,Stace (1991) - scape height
+5209,0,Stace (1991) - similar to A. danicus
+5210,0,Stace (1991) - stem usually floating
+5211,0,Stace (1991) - terrestrial height estimated as half the stem length
+5212,0,"Stace (1991), 3/4 to allow for scrambling"
+5213,0,"Stace (1991), average of 3 spp."
+5214,0,"Stace (1991), same as C. integrifolius"
+5215,0,Stace (1991);  Butcher (1961)
+5216,0,Stace (1991);  estimated canopy height (MOH)
+5217,0,Stace (1991);  length of submerged lvs estimated from fact that does not flower when water deep ...
+5218,0,Stace (1991);  submerged leaves assumed to be roughly same length
+5219,0,Stace (1991);  submerged length estimated as 3 times terrestrial
+5220,0,Stace (1991); Bruun (2005) Biol. Flora
+5221,0,Stace (19910
+5222,0,Stace (1997)
+5223,0,"Stace (1997) ""similar to A. norvegica"""
+5224,0,"Stace (1997) ""similar to C. urbicum"""
+5225,0,"Stace (1997) - 2/3 stem length ""suberect to procumbent"""
+5226,0,Stace (1997) - as A. novi-belgii
+5227,0,Stace (1997) - average of 3 subspecies
+5228,0,Stace (1997) - average of lf width and petiole length (the latter seems a bit extreme)
+5229,0,"Stace (1997) - biggest ones in Cambridge to 150 cm (MOH, personal observation)"
+5230,0,Stace (1997) - biggest ones in Cambridge to 2.2 m (MOH personal observation)
+5231,0,Stace (1997) - extreme max size given for 'stunted' natives
+5232,0,Stace (1997) - leaf length
+5233,0,Stace (1997) - petiole length
+5234,0,"Stace (1997) - this is also leaf length, average of CTW (1962) & Stace (1997)"
+5235,0,Stace (1997) = CTW (1962)
+5236,0,"Stace (1997) says 60 cm; but Aeschimann & Burdet (1994) give 50 cm limit, Aizpuru et al. (1999) ..."
+5237,0,"Stace (1997), similar to M. parviflora"
+5238,0,Stace (1997);  conf. by measurement in garden (MOH)
+5239,0,"Stace CA 1992    New Flora of the British Isles, Cambridge University Press."
+5240,0,"Stace,C. 2010 New FLora of the British Isles, third edition   Cambridge University Press"
+5243,0,Stamp1983
+5250,0,Steel et al. (1983)
+5252,0,Stefan1997
+5253,0,Steinger T.(2003): Evolution in stressfull environments II: adaptive value and costs of plasticity i
+5254,0,Steinlein (1991)
+5256,0,Stergios1976
+5257,0,Steven & Carlisle (1959)
+5258,0,Stevens (1932)
+5262,0,"Stewart A, Pearman DA, Preston CD (editors) 1994    Scarce Plants in Britain"
+5263,0,Stewart-Wade et al. (2002)
+5264,0,Stieglitz 2007
+5265,0,"Stiles W, Dellow ME 1923 Annals of Botany 38 209-212"
+5267,0,Stinglwagner et al 2005
+5271,0,Storkey J.(2004): Modelling Seedling Growth Rates of 18 Temperate Arable Weed Species as a Function
+5273,0,Stout & Sala 2003
+5274,0,Straw NA 1991    personal communication
+5277,0,"Strid, A., Tan, K. (editors) (1997-2002). Flora Hellenica. vol I. Koeltz Scientific Books, Koen ..."
+5280,0,Submerged leaves rarely develop (Preston & Croft 1997)
+5281,0,Submerged length as in Rich (1991);  emergent length estimated as half of this
+5285,0,"Sullivan, Janet 1994 In: Fire Effects Information System, [Online].   Picea abies"
+5287,0,"Summerhayes VS 1968    Wild Orchids of Britain, 2nd edition, Collins, London."
+5295,0,Swaine1977
+5296,0,Swanton (1986)
+5297,0,Swanton et al. (1992)
+5298,0,"Swarbrick JT, Raymond JC 1970 Annals of Botany 34 1123-1129"
+5300,0,Swift et al. 2008
+5304,0,Sánchez de Lorenzo-Cáceres 2007
+5305,0,T. A. Cope (2002) Flora Zambesiaca  Vol. 10 Part 4; Kew Publishing and Flora Zambesiaca Managin ...
+5306,0,T. Cope (1999) Flora Zambesiaca  Vol. 10 Part 2; Kew Publishing and Flora Zambesiaca Managing C ...
+5307,0,T. Müller (1963) Flora Zambesiaca  Vol. 2 Part 1; Kew Publishing and Flora Zambesiaca Managing  ...
+5308,0,TNC
+5310,0,Tackenberg2001
+5317,0,"Takkis, K. 2014. Changes in plant species richness and population performance in response to habitat loss and fragmentation. DISSERTATIONES BIOLOGICAE UNIVERSITATIS TARTUENSIS 255, 2014-04-07. Available from: http://hdl.handle.net/10062/39546"
+5318,0,Tamari1984
+5319,0,Tan
+5322,0,Tanaka1998
+5326,0,"Tapias, R., Climent, J., Pardos, J. A., Gil, L. (2004). Life histories of Mediterranean pines.  ..."
+5327,0,Taschereau PM 1977 Watsonia 11 195-198
+5330,0,Tausend et al. 2000
+5331,0,"Tavbanoolu, C., Catav, b.S., Oezuedooru, B. (2015). Fire-related germination and early seedling ..."
+5332,0,Tavsanoglu C. & Pausas J.G. 2018. A functional trait database for Mediterranean Basin plants. Scientific Data 5:180135. http://dx.doi.org/10.1038/sdata.2018.135
+5333,0,"Tavsanoglu, C. (2011). Fire-related cues (heat shock and smoke) and seed germination in a Cistu ..."
+5334,0,"Tavsanoglu, C., Catav, S. S. (2012). Seed size explains within-population variability in post-f ..."
+5335,0,"Tavsanoglu, C., Ergan, G., Catav, S.S., Zare, G., Kuecuekakyuez, K., Oezuedogru, B. (2017). Mul ..."
+5336,0,Taylor (1956)
+5337,0,"Taylor, G. 1999 Journal of Ecology 87 713-730 Biological Flora of the British Isles:"
+5338,0,"Taylor, K. 1997 Journal of Ecology 85 705-720 Biological Flora of the British Isles"
+5339,0,"Taylor, K. 1997 Journal of Ecology 85 721-731 Biological Flora of the British Isles :"
+5340,0,"Taylor, K. 1999 Journal of Ecology 87 1068-1077 Biological Flora of the British Isles:"
+5341,0,"Taylor, K., Rumsey, F. J. 2003 Journal of Ecology 91 908-921 Biological Flora of the British Isles:"
+5345,0,Terashim
+5347,0,"Terrestrial height (Stace 1991);  submerged length is water depth in Preston & Croft (1991), wh ..."
+5348,0,Terrestrial height estimated as 3 times with of lvs;  aquatic length from Butcher (1961)
+5349,0,Terrestrial height from Butcher (1961);  submerged length from Stace (1991)
+5350,0,"Terrestrial, petioles as in H. vulgaris;  aquatic, stem length estimated as twice petiole"
+5354,0,Texas A&M University 2007
+5355,0,Thanos CA et al 1991 Annals of Botany 68 469-475
+5356,0,"Thanos, C. A. (1993). Germination ecophysiology of Mediterranean aromatic plants. Pages 281-287 ..."
+5357,0,"Thanos, C. A., Daskalakou, E. N. (1993). Seed characteristics of Pinus brutia from various loca ..."
+5358,0,"Thanos, C. A., Georghiou, K., Delipetrou, P. (1994). Photoinhibition of seed germination in the ..."
+5359,0,"Thanos, C. A., Georghiou, K., Douma, D. J., Marangaki, C. J. (1991). Photoinhibition of seed ge ..."
+5360,0,"Thanos, C. A., Georghiou, K., Skarou, F. (1989). Glaucium flavum seed germination - an ecophysi ..."
+5361,0,"Thanos, C. A., Kadis, C. C., Skarou, F. (1995). Ecophysiology of germination in the aromatic pl ..."
+5364,0,Thiede1996
+5371,0,"Thomas, P.A., A. Polwart (2003) 2003 Journal of Ecology 91(3)  489‚Äì524 Taxus baccata L."
+5372,0,"Thomas, P.A., El-Bharghathi, M., and Polwart, A. 2011 Journal of Ecology 88 345-365 Biological ..."
+5373,0,Thompson & Turkington (1988)
+5374,0,"Thompson K, Bakker J, Bekker R 0    calculated from data in: The soil seed banks of North West"
+5375,0,"Thompson K, Baster K 1992 Functional Ecology 6 346-352"
+5376,0,"Thompson K, Grime JP 1983 Journal of Applied Ecology 20 141-156"
+5382,0,Threadgill (1986)
+5384,0,Thuiller W - Traits of European Alpine Flora - Wilfried Thuiller - OriginAlps Project - Centre National de la Recherche Scientifique
+5385,0,Tiley et al. (1996)
+5387,0,Timson J 1966 Journal of Ecology 54 815-821
+5388,0,Tissier et al. 2004
+5392,0,Tjoelker
+5396,0,Tognetti et al. 1998
+5397,0,Tognetti et al. 2001
+5414,0,Trifilò et al. 2007
+5415,0,"Troumbis, A. Y. (1996). Seed persistence versus soil seed bank persistence: The case of the pos ..."
+5416,0,"Troumbis, A., Trabaud, L. (1986). Comparison of reproductive biological attributes of two Cistu ..."
+5424,0,Tsuda & Tyree 1997
+5425,0,Turkington & Aarssen (1983)
+5426,0,Turkington & Burdon (1983)
+5427,0,Turkington & Cavers (1978a)
+5428,0,Turkington & Cavers (1979)
+5429,0,Turkington et al. (1980)
+5435,0,Turner
+5444,0,Tutin et al (1993)
+5445,0,"Tutin, T. G., Heywood, V. H., Burges, N. A., Moore, D. M., Valiente, D. H., Walters, S.M., Webb ..."
+5446,0,Typical maximum leaf length (MOH personal observation)
+5447,0,Tyree & Cochard 1996
+5448,0,Tyree et al. 1993
+5449,0,"U.S. Department of Agriculture, Forest Service"
+5450,0,USFS
+5453,0,University of California 1993
+5454,0,University of Florida 2004
+5455,0,University of Florida 2007
+5456,0,University of Montana 2007
+5458,0,Unpublished data Jens Kattge
+5459,0,Upadhyaya et al. (1988)
+5463,0,"Usta, T. (2007). The effects of high heat shock treatments on seeds feature of natural pine (Pi ..."
+5467,0,"Valencia, E., Mendez, M., Saavedra, N., Maestre, F. T. (2016). Plant size and leaf area influen ..."
+5470,0,"Van Cleemput,E., Roberts, D., Honnay, O., Somers, B. (2019). A novel procedure for measuring functional traits of herbaceous species through field spectroscopy. Methods in Ecology and Evolution. XXX(XXX). https://doi.org/10.1111/2041-210X.13237"
+5472,0,Vander Willigen et al. 2000
+5473,0,"Vanselow, K.A., Samimi, C., Breckle, S.-W. (2016): Preserving a Comprehensive Vegetation Knowledge Base – An Evaluation of Four Historical Soviet Vegetation Maps of the Western Pamirs (Tajikistan). PLoS ONE 11(2): e0148930. doi:10.1371/journal.pone.0148930"
+5483,0,"Velioolu, E., Tayanc, Y., Cengel, B., Kandemir, G. (2012). Genetic variability of seed characte ..."
+5485,0,Venable1985
+5488,0,Veneklaa
+5493,0,Verdcourt B 1948 Journal of Ecology 36 356-365
+5495,0,"Verdu, M. (2004). Physiological and reproductive differences between hermaphrodites and males i ..."
+5498,0,Verkaar HJ et al 1983 New Phytologist 95 335-344
+5499,0,Verkaar1983
+5502,0,Vilagrosa et al. 2003
+5503,0,"Vila -Cabrera, A., Martonez-Vilalta, J., Retana, J. (2015). Functional trait variation along en ..."
+5504,0,"Vile, D. 2005. Significations fonctionnelle et ecologique des traits des especes vegetales: exemple dans une succession post-cultural mediterraneenne et generalisations, PHD Thesis."
+5505,0,Villar
+5507,0,Villar Rafael(2001): Comparison of leaf construction costs in woody species with differing leaf life
+5508,0,"Villar Salvador, P. (2000). Estrategias ecologicas y funcionales del xilema en plantas lenosas  ..."
+5511,0,"Villar, R., Merino, J. (2001). Comparison of leaf construction costs in woody species with diff ..."
+5515,0,Vogt 2001
+5516,0,Volk Matthias(2001): Genotype x elevated CO2 interaction and allocation in calcereous grassland spec
+5517,0,"Von Holle, B. and D. Simberloff. 2004. Testing Fox's assembly rule:  Does plant invasion depend on recipient community structure? Oikos 105:551-563."
+5519,0,Vuille F-L 1987 Plant Systematics and Evolution 157 63-71
+5521,0,W. D. Clayton (1989) Flora Zambesiaca  Vol. 10 Part 3; Kew Publishing and Flora Zambesiaca Mana ...
+5522,0,W_Linera
+5523,0,Wada1994
+5524,0,"Wagenführ R. (2007) Holzatlas. 6., neu bearbeitete und erweiterte Auflage. Fachbuchverlag Leipzig"
+5528,0,Walcroft (1997)
+5529,0,Walcroft (2002)
+5532,0,Walters SM 1949 Journal of Ecology 37 192-206
+5534,0,Wambolt1989
+5536,0,Wang (1996)
+5543,0,"Ward HM 1908    Trees, Volume IV (Fruits), Cambridge University Press"
+5544,0,Ward L 1991    personal communication
+5545,0,Wardle (1961)
+5546,0,Wardle P 1961 Journal of Ecology 49 739-751
+5548,0,"Waring & Running, 1978"
+5557,0,Warwick & Black (1982)
+5559,0,"Water depth for floating lvs, estimated by MOH"
+5560,0,Water depth given by Preston & Croft (1997)
+5562,0,Watkinson AR 1978 Journal of Ecology 66 1033-1049
+5563,0,Watt AS 1931 Journal of Ecology 19 137-157
+5564,0,Watt TA 1987 Herbage Abstracts 57 1-16
+5565,0,Weaver & Lechowicz (1983)
+5566,0,Weaver & Riley (1982)
+5567,0,Weaver (2001)
+5568,0,Webb DA 1950 Journal of Ecology 38 185-213
+5569,0,Webb DA 1955 Journal of Ecology 43 319-330
+5570,0,"Webb N 1986    Heathlands, Collins, London"
+5576,0,Weiblen1995
+5578,0,Welch D 1991    personal communication
+5579,0,Wells TCE 1976 Journal of Ecology 64 757-774
+5580,0,Wells TCE 1991    personal communication
+5582,0,"Wellstein C., Chelli S., Campetella G., Bartha S., Galiè M., Spada F., Canullo R. (2013): Intraspecific phenotypic variability of plant functional traits in contrasting mountain grasslands habitats. Biodiversity and Conservation, 22(10), 2353-2374"
+5583,0,Wenny2000
+5584,0,Wenny2000a
+5587,0,Werner1975
+5589,0,Westcott2000
+5590,0,Westelaken2002
+5595,0,White et al (2000)
+5597,0,Whitehead (2004)
+5599,0,"Whittington WJ, Wilson GB, Humphries RN 1988 New Phytologist 109 505-514"
+5600,0,Wieser & Bahn 2004
+5602,0,Williams
+5603,0,Williams (1963)
+5604,0,Williams JT 1963 Journal of Ecology 51 711-725
+5605,0,Williams JT 1969 Journal of Ecology 57 831-841
+5606,0,Williams LR 1988 BSBI News 48 21-22
+5614,0,Willson & Jackson 2006
+5615,0,Willson et al. 2008
+5617,0,Wilson et al. (1995)
+5618,0,Wilson et al. (1999)
+5619,0,"Wilson, G.B., Whittington, W.J., and Humphries, R. N. 1995 Journal of Ecology 83 335-343 Biolog..."
+5625,0,"Wirth, C. and J. W. Lichstein. 2009. The Imprint of Species Turnover on Old-Growth Forest Carbon Balances - Insights From a Trait-Based Model of Forest Dynamics. Pages 81-113 in C. Wirth, G. Gleixner, and M. Heimann, editors. Old-Growth Forests: Function, Fate and Value. Springer, New York, Berlin, Heidelberg."
+5629,0,Wohlfahrt (1999)
+5633,0,Wood density database http://www.worldagroforestrycentre.org/sea/Products/AFDbases/WD/Index.htm Admi
+5634,0,Woodall1982
+5635,0,Woodell & Dale (1993)
+5636,0,Woodhead N 1951 Journal of Ecology 39 456-464
+5637,0,Woodhead N 1951 Journal of Ecology 39 465-469
+5638,0,Woodruff et al. 2008
+5639,0,Woodrum et al 2003
+5640,0,Woods of the world http://www.forestworld.com
+5641,0,Woodward FI 1991    personal communication
+5642,0,"Woodward FI, Pigott CD 1975 New Phytologist 74 323-334"
+5644,0,Wright
+5649,0,"Wright JP, Sutton-Grier A (2012) Does the leaf economic spectrum hold within local species pools across varying environmental conditions? Functional Ecology 2012  doi: 10.1111/1365-2435.12001"
+5661,0,"Wright, I. J., Dong, N., Maire, V., Prentice, I. C., Westoby, M., Doaz, S., Gallagher, R. V., J ..."
+5663,0,"Wright, I. J., P. B. Reich, M. Westoby, D. D. Ackerly, Z. Baruch, F. Bongers, J. Cavender-Bares, T. Chapin, J. H. C. Cornelissen, M. Diemer, J. Flexas, E. Garnier, P. K. Groom, J. Gulias, K. Hikosaka, B. B. Lamont, T. Lee, W. Lee, C. Lusk, J. J. Midgley, M. L. Navas, U. Niinemets, J. Oleksyn, N. Osada, H. Poorter, P. Poot, L. Prior, V. I. Pyankov, C. Roumet, S. C. Thomas, M. G. Tjoelker, E. J. Veneklaas, and R. Villar. 2004. The worldwide leaf economics spectrum. Nature 428:821-827."
+5664,0,"Wright, I. J., Reich, P. B., Westoby, M., Ackerly, D. D., Baruch, Z., Bongers, F., Cavender-Bar ..."
+5675,0,Wullschleger (1993)
+5679,0,"Xin-e Li; Yingying Nie; Xiaoyu Song; Renyi Zhang and Gang Wang*.Patterns of species diversity and functional diversity along a south-to north-facing slope in a sub-alpine meadow. Community Ecology, 2011, 12&#65288;2&#65289;&#65306;179-187"
+5685,0,Yamada1997
+5690,0,Yeo PF 1973 Botanical Journal of the Linnean Society 67 285-346
+5691,0,"Yesilyurt, E.B., Erik, S., Tavsanoglu, C. (2017) Inter-population variability in seed dormancy, ..."
+5693,0,"Yilmaz, M., Kaplan, A., Vermez, Y. (2013). Some seed characteristics of three extreme populatio ..."
+5694,0,Yolande Heslop-Harrison 2004 Journal of Ecology 94(6) 1071‚Äì1118 Pinguicula
+5699,0,"Yuecedag, C., Gezer, A. (2007). Beyaz cicekli disbudak (Fraxinus ornus L.) tohumlarinda degisik ..."
+5701,0,Yumoto1998
+5703,0,"Zanne, A. E., Lopez-Gonzalez, G., Coomes, D. A., Ilic, J., Jansen, S., Lewis, S. L., Miller, R. ..."
+5705,0,"Zare, G., Oezuedooru, B., Ergan, G., Tavbanoolu, C. (2018) Taxonomic notes on the genus Chaenor ..."
+5706,0,Zasada1983
+5707,0,"Zeydanly, U., Kurt, B. Tuefekcioolu, a. (2016). Datca Hurmalary Korunuyor. COMDEKS - GEF Kuecu ..."
+5709,0,Zhang L 1983 Acta Phytogeographica Suecicea 73 1-96
+5714,0,Zhang et al. 2009
+5728,0,"Zheng, W. 1983. Silva Sinica: Volume 1-4. China Forestry Publishing House, Beijing"
+5729,0,"Zheng, W. 1983. Silva Sinica: Volume 1-4. China Forestry Publishing House, Beijing."
+5739,0,"Zirbel CR, Bassett T, Grman E, Brudvig LA (2017) Plant functional traits and environmental conditions shape community assembly and ecosystem functioning during restoration. Journal of Applied Ecology 54(4): 1070-1079. https://doi.org/10.1111/1365-2664.12885 Zirbel CR, Basset T, Grman E, Brudvig LA (2017) Data from: Plant functional traits and environmental conditions shape community assembly and ecosystem functioning during restoration. Dryad Digital Repository. https://doi.org/10.5061/dryad.2175q"
+5740,0,Zotz
+5741,0,Zotz et al. 1994
+5742,0,Zotz et al. 1997
+5744,0,"[Internal governmental report] Morrison, I & Wickware G.M. Internal government report: project  ..."
+5745,0,a middling value;  most are smaller than S. aria
+5746,0,"anon 1992    Unpublished data, the Seed Bank, Kew Botanic Gardens"
+5747,0,as C. demersum
+5748,0,as E. palustris
+5749,0,as G. fluitans
+5750,0,as O. debilis
+5751,0,as P. farinosa
+5752,0,as R. omiophyllus
+5753,0,as S. officinale
+5754,0,as for F. officinalis
+5756,0,average
+5757,0,average of Aeschimann & Burdet (1994) and Stace (1997) - conf. by personal observation (MOH)
+5758,0,average of Butcher (1961) and CTW (1962)
+5759,0,average of Butcher (1961) and Sell & Murrell (1996)
+5760,0,average of Butcher (1961) and Stace (1991)
+5761,0,average of Butcher (1961) and Stace (1997)
+5762,0,average of CTW & Stace
+5763,0,average of CTW (1962) & Jermy et al. (1982)
+5764,0,average of CTW (1962) & Stace (1997)
+5765,0,average of CTW (1962) and Stace (1997)
+5766,0,average of CTW (1962) and Stace (1997) - leaf length
+5767,0,average of CTW and Butcher
+5768,0,"average of H&T (1996), Page (1997)"
+5769,0,average of H. distichon and H. vulgare
+5770,0,average of P. bertolonii and P. pratense
+5771,0,"average of P. humilis, P. angustifolia and P. pratensis"
+5772,0,average of Rich (1991) and CTW (1962)
+5773,0,average of Rich (1991) and Stace (1997)
+5774,0,"average of Sell & Murrell (1996) and Butcher (1961); about 100 (CDP, personal observation)"
+5775,0,average of Sell (draft) and Butcher (1961)
+5776,0,"average of Sell (draft) and Butcher (1961);  CTW (1962) ""slender to robust"""
+5777,0,average of Stace (1991) and Butcher (1961)
+5778,0,average of Stace (1997) and Aeschimann & Burdet (1994) - conf. by personal observation (MOH)
+5779,0,average of Stace (1997) and CTW (1962)
+5780,0,average of all except A. alpina
+5781,0,average of commoner spp.
+5782,0,average of previous values
+5783,0,average of species
+5784,0,average of ssp. brachyrrhyncha and ssp. oedocarpa
+5785,0,average of subspecies in Jermy et al. (1982)
+5786,0,average of subsppp. in CTW (1962)
+5788,0,canopy height estimated by CDP
+5792,0,"de Frutos A, Teresa Navarro, Yolanda Pueyo, Concepción L. Alados (2015) Inferring Resilience to Fragmentation-Induced Changes in Plant Communities in a Semi-Arid Mediterranean Ecosystem DOI: 10.1371/journal.pone.0118837"
+5799,0,"de Jong TJ, Klinkhamer PGL, Boorman LA 1990 Journal of Ecology 78 1123-1144"
+5805,0,depth of water indicated by Preston & Croft (1997)
+5807,0,eFloras 2007
+5808,0,"eFloras 2012 Missouri Botanical Garden, St. Louis, MO & Harvard Universit    http://www.efloras.org"
+5809,0,estimated as  2/3 Stace stem length
+5810,0,estimated as 1/2 CTW length 10 cm
+5811,0,estimated as 3 times scape height in CTW (1962)
+5812,0,estimated canopy height (MOH)
+5813,0,estimated height allowing decumbence (MOH)
+5814,0,estimated stem height (MOH)
+5815,0,estimated thickness (MOH)
+5816,0,"half length in Stace (1997) ""decumbent to ascending"""
+5820,0,http://doi.org/10.1007/s00442-007-0722-2
+5822,0,http://doi.org/10.1007/s00468-004-0319-x
+5828,0,http://doi.org/10.1007/s10342-008-0239-1
+5838,0,http://doi.org/10.1016/j.foreco.2006.02.020
+5853,0,http://doi.org/10.1051/forest:19990804
+5856,0,http://doi.org/10.1093/aob/mcq218
+5859,0,http://doi.org/10.1093/forestry/57.1.35
+5862,0,http://doi.org/10.1093/treephys/25.1.17
+5876,0,http://doi.org/10.1139/x03-164
+5878,0,http://doi.org/10.1139/x05-155
+5883,0,http://doi.org/10.1139/x98-146
+5940,0,ref105
+5944,0,similar to V. odorata (CTW 1962)
+5945,0,subsp. carota + 20 cm
+5946,0,typical high value
+5947,0,unpub.
+5949,0,van Andel & Rozema (1974)
+5951,0,"van Bodegom, unpublished"
+5963,0,various authors (2003) Flora Zambesiaca  Vol. 3 Part 7; Kew Publishing and Flora Zambesiaca Man ...
+5966,0,Österdahl Sofia(2003): Växtsamhällen på fjällrävslyor iett subarktiskt/alpint landskap / (Plant comm

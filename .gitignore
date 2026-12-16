@@ -54,6 +54,9 @@ src/*.o
 src/*.so
 src/*.dll
 
-# Large raw database, re-create with R/01_download_vegvault.R
-data/raw/*.sqlite
-data/raw/*.sqlite-*
+# Large raw database, re-create with R/01_Data_processing/01_Download_vegvault.R
+Data/Input/*.sqlite
+Data/Input/*.sqlite-*
+
+# Instructions for AI agents, kept local
+AGENTS.md
