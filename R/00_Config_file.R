@@ -34,7 +34,8 @@ vec_packages_required <-
     "readr",
     "RSQLite",
     "stringr",
-    "tibble"
+    "tibble",
+    "vaultkeepr"
   )
 
 # Base R only, because purrr itself may be among the missing packages.

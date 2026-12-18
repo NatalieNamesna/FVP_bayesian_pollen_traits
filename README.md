@@ -9,7 +9,7 @@ Bayesian probabilistic framework for linking contemporary plant functional trait
 | `R/00_Config_file.R` | Packages, paths, figure settings; sources the functions |
 | `R/01_Data_processing/` | Scripts from `Data/Input` to `Data/Processed`; `Run_01.R` runs them all |
 | `R/Functions/` | One function per file |
-| `python/` | Python version of the extraction, see below |
+| `tests/` | `Run_tests.R` runs all tests; `testthat/` holds one test file per function |
 | `Data/Input/` | Raw data, read-only |
 | `Data/Processed/` | Written only by scripts |
 
@@ -20,9 +20,10 @@ From the project root, in R:
 ```r
 renv::restore()                          # once
 source("R/01_Data_processing/Run_01.R")  # downloads 6.5 GB on the first run
+source("tests/Run_tests.R")              # all tests of the functions
 ```
 
-The current files in `Data/Processed/` were made with `python python/02_extract_czech_heights.py` (Python standard library only), because Windows blocked some R packages. The Python script can be removed once the R script has been run and gives the same row counts: 1,251 taxa, 322,708 heights and 1,664 references.
+`02_Extract_czech_heights.R` queries VegVault with [vaultkeepr](https://ondrejmottl.github.io/vaultkeepr/) 0.2.0 (installed from GitHub, recorded in `renv.lock`). The database is opened read-only and nothing is written to it. vaultkeepr selects by bounding box only, so `R/Functions/select_dataset_by_border.R` narrows the selection to the exact border.
 
 ## Data
 
@@ -35,7 +36,7 @@ Accessed 2026-12-16.
 | --- | --- |
 | `czech_taxa.csv` | One row per taxon name recorded in Czechia |
 | `czech_plant_heights.csv.gz` | One row per height value |
-| `references.csv` | References of the plots and heights used, plus all that VegVault marks as mandatory (some concern climate, soil or pollen data not used here) |
+| `references.csv` | References linked to the plots, samples, taxa, traits, data sources and sampling methods used, plus all that VegVault marks as mandatory (some concern climate, soil or pollen data not used here). `reference_source` lists the link levels; `Mandatory` marks VegVault's mandatory list |
 
 ### Definitions
 
